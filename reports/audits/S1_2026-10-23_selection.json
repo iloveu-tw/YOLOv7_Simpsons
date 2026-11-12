@@ -1,0 +1,57 @@
+{
+  "status": "draft_pending_user_confirmation",
+  "source_count": 2469,
+  "selected": 717,
+  "positive": 637,
+  "negative": 80,
+  "positive_target": 720,
+  "positive_gap": 83,
+  "negative_percent": 11.16,
+  "positive_reviewed": 793,
+  "negative_reviewed": 100,
+  "positive_visual_excluded": 156,
+  "negative_visual_excluded": 20,
+  "role_image_counts": {
+    "homer_simpson": 381,
+    "marge_simpson": 195,
+    "bart_simpson": 245,
+    "lisa_simpson": 183,
+    "maggie_simpson": 75
+  },
+  "ge2": 243,
+  "all5": 37,
+  "selected_identity_pending": 0,
+  "source_sha256": "f9fd0ce332bafd520ca58ba7818d13792a90b785e2b69b7c67f0d8a38145a6f8",
+  "decisions_sha256": "51023593c27e677297c02a82c8b7c3b51b64ee1add534806b57b65088c9a617e",
+  "hash_and_size_verified": 2469,
+  "dimensions_present": 2469,
+  "files": {
+    "reports/private/S1_2026-10-23_selection_draft_excel.csv": {
+      "sha256": "710a6fa3bac3a9a0194d84e568f61a682d095667107b22320f1c7404416624b4",
+      "bytes": 336383,
+      "utf8_bom": true
+    },
+    "reports/private/S1_2026-10-23_selection_positive_excel.csv": {
+      "sha256": "cf50543a61ca431ad77ebd238e9c9f78c4606a257112939ec54c9134fb756bf1",
+      "bytes": 297920,
+      "utf8_bom": true
+    },
+    "reports/private/S1_2026-10-23_selection_negative_excel.csv": {
+      "sha256": "fd6b60b2c519691da8930788d9563de57ce052fb06936b240f66e0558da290aa",
+      "bytes": 38827,
+      "utf8_bom": true
+    },
+    "reports/private/S1_2026-10-23_selection_ledger_excel.csv": {
+      "sha256": "7752e6f448fc5f9c841f8a64ca7c8645e0d77282d7b4aea68232f6108e8c3576",
+      "bytes": 1272334,
+      "utf8_bom": true
+    }
+  },
+  "errors": [],
+  "limitations": [
+    "聯絡表預覽複核非全解析度人工確認；角色統計沿用入選圖片初審欄位，非框數真值。",
+    "尚未完整場景分組、切分、標註或建立 CVAT 任務。",
+    "負例不建立第六類；匯出時零框處理尚未驗證。",
+    "初審誤判疑義另存選圖決策，不覆寫歷史初審統計。"
+  ]
+}

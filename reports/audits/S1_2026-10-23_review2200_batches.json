@@ -1,0 +1,214 @@
+{
+  "batches": {
+    "batch_1": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 76,
+        "marge_simpson": 49,
+        "bart_simpson": 51,
+        "lisa_simpson": 34,
+        "maggie_simpson": 32
+      },
+      "any_target": 104,
+      "ge2": 53,
+      "all5": 17,
+      "identity_pending": 29,
+      "only_pending": 12,
+      "coappearance_pending": 7
+    },
+    "batch_2": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 61,
+        "marge_simpson": 23,
+        "bart_simpson": 38,
+        "lisa_simpson": 33,
+        "maggie_simpson": 9
+      },
+      "any_target": 94,
+      "ge2": 31,
+      "all5": 7,
+      "identity_pending": 27,
+      "only_pending": 15,
+      "coappearance_pending": 5
+    },
+    "batch_3": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 54,
+        "marge_simpson": 39,
+        "bart_simpson": 51,
+        "lisa_simpson": 38,
+        "maggie_simpson": 23
+      },
+      "any_target": 90,
+      "ge2": 45,
+      "all5": 15,
+      "identity_pending": 23,
+      "only_pending": 10,
+      "coappearance_pending": 4
+    },
+    "batch_4": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 57,
+        "marge_simpson": 33,
+        "bart_simpson": 48,
+        "lisa_simpson": 29,
+        "maggie_simpson": 18
+      },
+      "any_target": 90,
+      "ge2": 43,
+      "all5": 11,
+      "identity_pending": 22,
+      "only_pending": 14,
+      "coappearance_pending": 6
+    },
+    "batch_5": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 61,
+        "marge_simpson": 36,
+        "bart_simpson": 39,
+        "lisa_simpson": 33,
+        "maggie_simpson": 16
+      },
+      "any_target": 89,
+      "ge2": 45,
+      "all5": 11,
+      "identity_pending": 28,
+      "only_pending": 19,
+      "coappearance_pending": 10
+    },
+    "batch_6": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 60,
+        "marge_simpson": 31,
+        "bart_simpson": 41,
+        "lisa_simpson": 37,
+        "maggie_simpson": 22
+      },
+      "any_target": 93,
+      "ge2": 45,
+      "all5": 14,
+      "identity_pending": 15,
+      "only_pending": 9,
+      "coappearance_pending": 5
+    },
+    "batch_7": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 48,
+        "marge_simpson": 39,
+        "bart_simpson": 41,
+        "lisa_simpson": 31,
+        "maggie_simpson": 19
+      },
+      "any_target": 85,
+      "ge2": 37,
+      "all5": 13,
+      "identity_pending": 21,
+      "only_pending": 14,
+      "coappearance_pending": 7
+    },
+    "batch_8": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 60,
+        "marge_simpson": 27,
+        "bart_simpson": 28,
+        "lisa_simpson": 20,
+        "maggie_simpson": 14
+      },
+      "any_target": 82,
+      "ge2": 31,
+      "all5": 7,
+      "identity_pending": 19,
+      "only_pending": 13,
+      "coappearance_pending": 4
+    },
+    "batch_9": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 53,
+        "marge_simpson": 38,
+        "bart_simpson": 40,
+        "lisa_simpson": 35,
+        "maggie_simpson": 20
+      },
+      "any_target": 85,
+      "ge2": 35,
+      "all5": 19,
+      "identity_pending": 12,
+      "only_pending": 8,
+      "coappearance_pending": 5
+    },
+    "batch_10": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 53,
+        "marge_simpson": 26,
+        "bart_simpson": 34,
+        "lisa_simpson": 30,
+        "maggie_simpson": 16
+      },
+      "any_target": 86,
+      "ge2": 36,
+      "all5": 7,
+      "identity_pending": 25,
+      "only_pending": 17,
+      "coappearance_pending": 7
+    },
+    "batch_11": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 53,
+        "marge_simpson": 35,
+        "bart_simpson": 30,
+        "lisa_simpson": 33,
+        "maggie_simpson": 17
+      },
+      "any_target": 83,
+      "ge2": 33,
+      "all5": 14,
+      "identity_pending": 13,
+      "only_pending": 9,
+      "coappearance_pending": 2
+    }
+  },
+  "cumulative": {
+    "reviewed": 2200,
+    "by_class": {
+      "homer_simpson": 636,
+      "marge_simpson": 376,
+      "bart_simpson": 441,
+      "lisa_simpson": 353,
+      "maggie_simpson": 206
+    },
+    "any_target": 981,
+    "ge2": 434,
+    "all5": 135,
+    "identity_pending": 234,
+    "only_pending": 140,
+    "coappearance_pending": 62
+  },
+  "input_sha256": {
+    "reports/private/S1_2026-10-23_review2000_review.csv": "568f0c3bc5fded7fd436c39cb7595dc772c79faa0a820f980d84ea6ba0868934",
+    "reports/private/S1_2026-10-23_review2200_manifest.json": "b45f5f24ce1262a9e6d2cdca4229476e8722d817e1881f92304e8b871ab2e556",
+    "reports/private/S1_2026-10-23_review2200_observations.json": "2bd56e4c85ae60d735d28519057bd911ecb96f65e782a53f6a7a35307e0acaa3",
+    "reports/audits/S1_2026-10-23_review2000_batches.json": "f2e9768c9492996a41351ead34c7ce6db762f99b7e4925882a5cca665f6034f2"
+  },
+  "errors": [],
+  "status": "第 11 批完成後停止，等待使用者確認 token 用量才繼續",
+  "limitations": "視覺初審非框真值；前 600 張寬高未補填，新批 200 張已記錄。",
+  "historical_corrections": [
+    {
+      "sample_id": 201,
+      "before": "Bart",
+      "after": "Lisa",
+      "evidence_sample_id": 836,
+      "reason": "201 與 836 原圖確認為 Lisa 滑雪；只訂正新彙整表，不改歷史原檔"
+    }
+  ]
+}

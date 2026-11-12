@@ -1,0 +1,38 @@
+{
+  "version": "v0.2",
+  "status": "draft_pending_human_review",
+  "images": 15,
+  "boxes": 34,
+  "role_image_counts": {
+    "homer_simpson": 8,
+    "marge_simpson": 8,
+    "bart_simpson": 7,
+    "lisa_simpson": 6,
+    "maggie_simpson": 5
+  },
+  "any_target_images": 15,
+  "ge2": 8,
+  "all5": 2,
+  "identity_pending": 0,
+  "coappearance_pending": 0,
+  "cumulative_unique_reviewed": 2469,
+  "added_unique_images": 0,
+  "observations_sha256": "6505f9fd1d252b538c9657f99e6278655b9c3c95513b9dac4c34fb5d50aef357",
+  "source_sha256": "cf50543a61ca431ad77ebd238e9c9f78c4606a257112939ec54c9134fb756bf1",
+  "checks": {
+    "source_hash_size_dimensions_unique": "PASS",
+    "class_numeric_boundary": "PASS",
+    "txt_round_trip_max_error_0.00002px": "PASS",
+    "preview_from_txt": "PASS",
+    "human_ground_truth": "未驗證",
+    "human_correction_time": "未驗證",
+    "full_scene_grouping": "未驗證",
+    "CVAT_YOLOv7_import": "未驗證"
+  },
+  "selection_positive": 637,
+  "selection_negative": 80,
+  "positive_target": 720,
+  "positive_gap": 83,
+  "errors": [],
+  "private_audit_sha256": "5e3e6e7c3c04c4aae6b00934813828a0e3918dfb4a718bfeb18d515848af7391"
+}

@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-10-22T21:18:18.852801+08:00",
+  "images": 3240,
+  "unique_sha256": 2469,
+  "image_bytes": 165089128,
+  "inventory_sha256_multiset_matches": true,
+  "unique_candidates_sha256_set_matches": true,
+  "scene_csv_rows": 2469,
+  "scene_groups": 2410,
+  "multi_image_groups": 53,
+  "multi_group_images": 112,
+  "private_manifest_sha256": "aa9c8dd91fadd009939e44281d5e592eb22404aab63d9f4357adbae1c913f627",
+  "errors": [],
+  "report_markdown_files": [
+    {
+      "source_relative_path": "reports/dataset_research/simpsons/P3_5_7/P3_5_7_report.md",
+      "sha256": "0ab62cde94583d15126999939ef5c6a64a5243dbc998672d1075e7d53b384ba3",
+      "bytes": 1094
+    },
+    {
+      "source_relative_path": "reports/dataset_research/simpsons/P3_8/P3_8_report.md",
+      "sha256": "7841a45ba5c018dd6f9d24a15faeefad135ed2544a06e9801660e22e23913850",
+      "bytes": 315
+    },
+    {
+      "source_relative_path": "reports/dataset_research/simpsons/P3_9/P3_9_report.md",
+      "sha256": "58e570fc7025a159f37fc3838f2603ea3b70822c3acd9e2861d7fd5c0f04acb1",
+      "bytes": 896
+    },
+    {
+      "source_relative_path": "reports/dataset_research/simpsons/P3_10/P3_10_batch01_review_report.md",
+      "sha256": "87b85b44f8150a601bed6081ab13bb0df1f8a5675daab68232e9276614c3c9e1",
+      "bytes": 1779
+    },
+    {
+      "source_relative_path": "reports/dataset_research/simpsons/P3_10/P3_10_report.md",
+      "sha256": "2fe3fdb608892d7b7e6bfe5ecc451a957aa63e00b350196bb62da95c2051a1b8",
+      "bytes": 420
+    },
+    {
+      "source_relative_path": "reports/dataset_research/simpsons/P3_10/original30_review/P3_10_original30_preliminary_report.md",
+      "sha256": "c94d1e3d5b90238363c7cd093c197f3889abb52248234db90de4ae057aeac919",
+      "bytes": 1360
+    },
+    {
+      "source_relative_path": "reports/dataset_research/simpsons/P3_10/original30_review/P3_10_original30_report.md",
+      "sha256": "e1f064cbbeae0d2b1a846dc6269130a9af37771ddf2e9bd056049c0d353f4412",
+      "bytes": 433
+    }
+  ]
+}

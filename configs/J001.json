@@ -1,0 +1,32 @@
+{
+  "study_id": "J001",
+  "epochs": 60,
+  "image_size": 640,
+  "hyp": "configs/hyp.J001.yaml",
+  "trials": [
+    {
+      "trial_id": "J001_S20261029",
+      "base_experiment": "D001",
+      "seed": 20261029,
+      "scale": 0.25,
+      "run_dir": "runs/experiments/J001_S20261029",
+      "baseline_run": "runs/experiments/D001"
+    },
+    {
+      "trial_id": "J001_S20261102",
+      "base_experiment": "D001",
+      "seed": 20261102,
+      "scale": 0.25,
+      "run_dir": "runs/experiments/J001_S20261102",
+      "baseline_run": "runs/experiments/I001_D_S20261102"
+    },
+    {
+      "trial_id": "J001_S20261103",
+      "base_experiment": "D001",
+      "seed": 20261103,
+      "scale": 0.25,
+      "run_dir": "runs/experiments/J001_S20261103",
+      "baseline_run": "runs/experiments/I001_D_S20261103"
+    }
+  ]
+}

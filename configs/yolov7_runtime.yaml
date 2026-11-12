@@ -1,0 +1,13 @@
+# 2026-10-25裝置與預訓練權重基線；不是啟動正式訓練的授權。
+device: cpu
+precision: FP32
+loss_ota: 0
+model_cfg: vendor/yolov7/cfg/training/yolov7.yaml
+hyp: configs/hyp.cpu.compat.yaml
+pretrained: weights/pretrained/yolov7_training.pt
+pretrained_sha256: 54c0651ef2d866584f9dcdcbd2a60c9f8fb0ee9e444af3dfd67b8c1e023f75f4
+nc: 5
+names: [homer_simpson, marge_simpson, bart_simpson, lisa_simpson, maggie_simpson]
+# 640／batch 1為合成驗收條件，正式尺寸、batch、epochs與學習率仍待確認。
+formal_hyperparameters_confirmed: false
+formal_training_started: false

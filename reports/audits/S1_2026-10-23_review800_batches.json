@@ -1,0 +1,92 @@
+{
+  "batches": {
+    "batch_1": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 76,
+        "marge_simpson": 49,
+        "bart_simpson": 51,
+        "lisa_simpson": 34,
+        "maggie_simpson": 32
+      },
+      "any_target": 104,
+      "ge2": 53,
+      "all5": 17,
+      "identity_pending": 29,
+      "only_pending": 12,
+      "coappearance_pending": 7
+    },
+    "batch_2": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 61,
+        "marge_simpson": 23,
+        "bart_simpson": 39,
+        "lisa_simpson": 32,
+        "maggie_simpson": 9
+      },
+      "any_target": 94,
+      "ge2": 31,
+      "all5": 7,
+      "identity_pending": 27,
+      "only_pending": 15,
+      "coappearance_pending": 5
+    },
+    "batch_3": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 54,
+        "marge_simpson": 39,
+        "bart_simpson": 51,
+        "lisa_simpson": 38,
+        "maggie_simpson": 23
+      },
+      "any_target": 90,
+      "ge2": 45,
+      "all5": 15,
+      "identity_pending": 23,
+      "only_pending": 10,
+      "coappearance_pending": 4
+    },
+    "batch_4": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 57,
+        "marge_simpson": 33,
+        "bart_simpson": 48,
+        "lisa_simpson": 29,
+        "maggie_simpson": 18
+      },
+      "any_target": 90,
+      "ge2": 43,
+      "all5": 11,
+      "identity_pending": 22,
+      "only_pending": 14,
+      "coappearance_pending": 6
+    }
+  },
+  "cumulative": {
+    "reviewed": 800,
+    "by_class": {
+      "homer_simpson": 248,
+      "marge_simpson": 144,
+      "bart_simpson": 189,
+      "lisa_simpson": 133,
+      "maggie_simpson": 82
+    },
+    "any_target": 378,
+    "ge2": 172,
+    "all5": 50,
+    "identity_pending": 101,
+    "only_pending": 51,
+    "coappearance_pending": 22
+  },
+  "input_sha256": {
+    "reports/private/S1_2026-10-23_review600_review.csv": "4e7f1dce2a3e422753081f84697d2898e17ac06d5a98bf3a6b066d9e7f6b0167",
+    "reports/private/S1_2026-10-23_review800_manifest.json": "bcacb0c9d66409661380f85d6ed6381ee79bbdee3b271b0c9d43efc0b3b8093b",
+    "reports/private/S1_2026-10-23_review800_observations.json": "5fa863f521f86e729fd82125384b21b10e57b24bbc912200107f5bd52bac6b58"
+  },
+  "errors": [],
+  "status": "第 4 批完成後停止，等待使用者確認 token 用量才繼續",
+  "limitations": "視覺初審非框真值；前 600 張寬高未補填，新批 200 張已記錄。"
+}

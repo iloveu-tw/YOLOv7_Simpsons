@@ -1,0 +1,71 @@
+# 本機資料、標註與訓練產物
+/data/
+/annotations/
+/results/
+/runs/
+/weights/
+/output/pdf/
+/vendor/yolov7/
+
+# 影像、影片、資料封裝與模型權重（含大寫副檔名）
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[gG][iI][fF]
+*.[wW][eE][bB][pP]
+*.[bB][mM][pP]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[aA][vV][iI]
+*.[mM][kK][vV]
+*.parquet
+*.arrow
+*.zip
+*.tar
+*.gz
+*.7z
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# 憑證與本機服務設定
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+client_secret*.json
+secrets/
+.aws/
+docker-compose*.yml
+docker-compose*.yaml
+compose.local.*
+
+# 稽核私密明細；純文字摘要須人工審查後才納入 Git
+/reports/private/
+*.private.*
+
+# 暫存下載與交付報表
+/tmp_download/
+/outputs/
+/output/
+train560_manual_2026-10-27_cvat_v1.zip
+
+# 環境、快取與系統暫存
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.DS_Store
+*.log

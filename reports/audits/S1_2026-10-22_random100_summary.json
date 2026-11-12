@@ -1,0 +1,51 @@
+{
+  "population": 2469,
+  "sample_size": 100,
+  "seed": 20261022,
+  "coappearance": {
+    "no": 66,
+    "yes": 29,
+    "uncertain": 5
+  },
+  "confirmed_proportion": 0.29,
+  "sample_identification_bounds": [
+    0.29,
+    0.34
+  ],
+  "wilson95_confirmed": [
+    0.2101483574912227,
+    0.3853889117557111
+  ],
+  "wilson95_if_uncertain_all_yes": [
+    0.25461520797348164,
+    0.43722271145275377
+  ],
+  "confirmed_role_images": {
+    "homer_simpson": 38,
+    "marge_simpson": 28,
+    "bart_simpson": 31,
+    "lisa_simpson": 19,
+    "maggie_simpson": 20
+  },
+  "quality_triage": {
+    "usable": 50,
+    "review": 50
+  },
+  "coappearance_uncertain_ids": [
+    12,
+    18,
+    26,
+    27,
+    79
+  ],
+  "has_confirmed_target": 56,
+  "usable_with_confirmed_target": 33,
+  "review_csv_sha256": "f91aebaf28b70bcdacb12dfe9c834c19c32eeccd94845bc0a37805a104fe9091",
+  "limitations": [
+    "AI 視覺初審，非小組雙人覆核或正式框標註",
+    "依圖像內容包含插畫／拼貼／相片中的人物；不是一般場景合格率",
+    "未知角色／背景相片／裁切另列不確定",
+    "Wilson 為二項近似，未做有限母體修正，不含辨識與場景依賴誤差",
+    "不是全量普查；不能直接估算正式標註框數"
+  ]
+}

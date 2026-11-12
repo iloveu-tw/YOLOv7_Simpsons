@@ -1,0 +1,90 @@
+{
+  "version": "S1_2026-10-24_selection800_v1",
+  "status": "draft_800_pending_manual_annotation_and_full_scene_grouping",
+  "additions": {
+    "images": 83,
+    "role_image_counts": {
+      "homer_simpson": 46,
+      "marge_simpson": 31,
+      "bart_simpson": 41,
+      "lisa_simpson": 34,
+      "maggie_simpson": 12
+    },
+    "any_target": 83,
+    "ge2": 40,
+    "all5": 3,
+    "identity_pending": 43,
+    "coappearance_pending": 19
+  },
+  "selected": {
+    "images": 800,
+    "role_image_counts": {
+      "homer_simpson": 427,
+      "marge_simpson": 226,
+      "bart_simpson": 286,
+      "lisa_simpson": 217,
+      "maggie_simpson": 87
+    },
+    "any_target": 720,
+    "ge2": 283,
+    "all5": 40,
+    "identity_pending": 43,
+    "coappearance_pending": 19
+  },
+  "positive": 720,
+  "negative": 80,
+  "positive_gap": 0,
+  "negative_percent": 10.0,
+  "source_images_hash_size_dimensions_verified": 2469,
+  "cumulative_unique_reviewed": 2469,
+  "new_source_images": 0,
+  "visual_screen_pool": 235,
+  "extra_lookup_pool": 120,
+  "original_observation_records": 112,
+  "reviewed_this_run": {
+    "images": 408,
+    "role_image_counts": {
+      "homer_simpson": 186,
+      "marge_simpson": 126,
+      "bart_simpson": 132,
+      "lisa_simpson": 125,
+      "maggie_simpson": 62
+    },
+    "any_target": 283,
+    "ge2": 140,
+    "all5": 36,
+    "identity_pending": 69,
+    "coappearance_pending": 25
+  },
+  "reviewed_statistics_method": "本輪篩看與近似對照的去重範圍；角色沿用歷史初審並以原尺寸觀察訂正，非全量團隊人工真值。",
+  "source_hashes": {
+    "reports/private/S1_2026-10-23_selection_ledger_excel.csv": "7752e6f448fc5f9c841f8a64ca7c8645e0d77282d7b4aea68232f6108e8c3576",
+    "reports/private/S1_2026-10-23_selection_draft_excel.csv": "710a6fa3bac3a9a0194d84e568f61a682d095667107b22320f1c7404416624b4"
+  },
+  "decisions_sha256": "e6b7e11d03d16555c670bf78a3af885506d78e98d892e0534e230cff3e4be038",
+  "evidence_hashes": {
+    "reports/private/S1_2026-10-24_replenish83/review_pool.json": "337ffee15e56e69897d3966f8087c6c900197815ff1aff8d82e6438ef8138b78",
+    "reports/private/S1_2026-10-24_replenish83/review_pool_v2.json": "347c566e61a0da4590ab5e02c989889a884026ca1bc750340d8d212463adb3b3",
+    "reports/private/S1_2026-10-24_replenish83/screening.json": "626cc1dbe0c3ad525a1d0358bfecc038e8013f2e64b4370cad4478f4f7dd15de",
+    "reports/private/S1_2026-10-24_replenish83/extra_pool.json": "4652f1eb75c5f6a06f6e6617bb4037d3ae17c91342598b76c0dfb3bfe5b557e9",
+    "reports/private/S1_2026-10-24_replenish83/final_observations.json": "12fca1829a71d9409bd59deb45a1c792d108430ec0adaebb324e10be4f18c031",
+    "reports/private/S1_2026-10-24_replenish83/final_near_visual.json": "f4a758d06f7251c49d15fe6b513c08bb3810a73bd5e5b8e5222c5e882c931c2a",
+    "reports/private/S1_2026-10-24_replenish83/feature_matches_v2.json": "4d9f7f5fe04bd1b490ddea6af4906f23014ff29866dae4666acf6b30f092cbd1"
+  },
+  "checks": {
+    "800_unique_hashes_positive_negative_disjoint": "PASS",
+    "original_717_retained_negative80_unchanged": "PASS",
+    "source_integrity": "PASS",
+    "full_scene_grouping_and_split": "未驗證",
+    "manual_boxes": "未驗證"
+  },
+  "known_scene_links": 15,
+  "errors": [],
+  "limitations": [
+    "身份不明的額外片段不計確認角色；主體至少一類已確認，不等於全圖人物及框線已完成覆核。",
+    "近似比對與人工目視對照非完整場景分組保證；不同動作同場景保留關聯，正式切分前需完成分組。",
+    "既有637張角色沿用舊選圖欄位，本次未全量原圖重審；新增83張採本輪原圖判讀。",
+    "正式標框由團隊自行執行；本次未建立任何新YOLO TXT、分工或CVAT任務。"
+  ],
+  "private_audit_sha256": "5168f209e93ac9afc2182c6d5c8feafce86d1df73d82921e1b657167efb6bbbc"
+}

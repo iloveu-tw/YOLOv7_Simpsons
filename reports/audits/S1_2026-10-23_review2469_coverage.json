@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "population": 2469,
+  "reviewed": 2469,
+  "unreviewed": 0,
+  "unique_sha256": 2469,
+  "verified_files": 2469,
+  "total_bytes": 112490333,
+  "previous_2200_rows_unchanged": true,
+  "all_batch_sums_match": true,
+  "excel_bom_only": true,
+  "dimensions_missing_first_600": true,
+  "errors": [],
+  "review_csv_sha256": "f9fd0ce332bafd520ca58ba7818d13792a90b785e2b69b7c67f0d8a38145a6f8"
+}

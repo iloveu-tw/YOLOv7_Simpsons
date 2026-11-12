@@ -1,0 +1,72 @@
+{
+  "batches": {
+    "batch_1": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 76,
+        "marge_simpson": 49,
+        "bart_simpson": 51,
+        "lisa_simpson": 34,
+        "maggie_simpson": 32
+      },
+      "any_target": 104,
+      "ge2": 53,
+      "all5": 17,
+      "identity_pending": 29,
+      "only_pending": 12,
+      "coappearance_pending": 7
+    },
+    "batch_2": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 61,
+        "marge_simpson": 23,
+        "bart_simpson": 39,
+        "lisa_simpson": 32,
+        "maggie_simpson": 9
+      },
+      "any_target": 94,
+      "ge2": 31,
+      "all5": 7,
+      "identity_pending": 27,
+      "only_pending": 15,
+      "coappearance_pending": 5
+    },
+    "batch_3": {
+      "reviewed": 200,
+      "by_class": {
+        "homer_simpson": 54,
+        "marge_simpson": 39,
+        "bart_simpson": 51,
+        "lisa_simpson": 38,
+        "maggie_simpson": 23
+      },
+      "any_target": 90,
+      "ge2": 45,
+      "all5": 15,
+      "identity_pending": 23,
+      "only_pending": 10,
+      "coappearance_pending": 4
+    }
+  },
+  "cumulative": {
+    "reviewed": 600,
+    "by_class": {
+      "homer_simpson": 191,
+      "marge_simpson": 111,
+      "bart_simpson": 141,
+      "lisa_simpson": 104,
+      "maggie_simpson": 64
+    },
+    "any_target": 288,
+    "ge2": 129,
+    "all5": 39,
+    "identity_pending": 79,
+    "only_pending": 37,
+    "coappearance_pending": 16
+  },
+  "source_sha256": "6b2d7ce67169fadfe5e109490ffcec6f1627a8c96d0a92ef12b2e4ccbadb7297",
+  "manifest_sha256": "aa9fb0fa24570ccba972c3a8b342fccbb1a195e006774f6a3bd1897a46437a72",
+  "errors": [],
+  "limitations": "Codex 視覺初審，非框真值；保留身份及形式疑義，未正式分組切分。"
+}

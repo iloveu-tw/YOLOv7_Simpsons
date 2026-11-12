@@ -1,0 +1,83 @@
+{
+  "protocol": {
+    "split": "val",
+    "label_version": "val_v4",
+    "images": 120,
+    "boxes": 246,
+    "empty_txt": 12,
+    "image_size": 640,
+    "batch_size": 2,
+    "workers": 0,
+    "device": "mps",
+    "precision": "FP32",
+    "candidate_conf": 0.001,
+    "nms_iou": 0.6,
+    "matrix_conf": 0.25,
+    "matrix_iou": 0.45,
+    "v5_metric": false,
+    "model_role": "EMA"
+  },
+  "candidates": [
+    {
+      "id": "AA001",
+      "seed": 20261029,
+      "epoch": 58,
+      "run": "runs/experiments/AA001",
+      "checkpoint_sha256": "32221a2909d79968830feae2a074f133c2b10ed335dad0e28c3b9051e5776d6b",
+      "source_hashes": {
+        "report.json": "73af65789e390b2818fc7fcfa1437557c7b49c4515cfe4fe0bcdb0bdef33acea",
+        "preflight.json": "48b34f7e6688701e53a5aa2cdc8f873943d2910a09362e67ded427df7ddbfa35",
+        "hyp.yaml": "40062d7cb2db7c7c1268be211e3b53cc6970e32b1a5f4e8df9394b1e9970c0f8",
+        "opt.yaml": "4b17cbf120bf8ee057598e8cbd56eaab3f44b61dcf13a725afe5983f4fb67d70",
+        "best_validation/metrics.json": "e43dfb13bb4cec23170f6d3b35aa0cc87e9aeb62ff8f0143e8a53d6aeece4891"
+      }
+    },
+    {
+      "id": "AA001_S20261102",
+      "seed": 20261102,
+      "epoch": 60,
+      "run": "runs/experiments/AA001_S20261102",
+      "checkpoint_sha256": "84bd42b48c785f998a975f0136843c1f4cb7418974f4e32a373cf80be0e8d4f4",
+      "source_hashes": {
+        "report.json": "2921583ae28f30bcbebba8eabf40872b50e1ff2b5c4e72cde54b85e0d516a644",
+        "preflight.json": "98c1a0248d2bd275f449796cd1dd4d88538b4bea3364957195a35e22e25c8f3f",
+        "hyp.yaml": "40062d7cb2db7c7c1268be211e3b53cc6970e32b1a5f4e8df9394b1e9970c0f8",
+        "opt.yaml": "4709ea7d3ab8f9b2e0812720de80771da68a09875803b8a2881fb8f64e9d5c65",
+        "best_validation/metrics.json": "2212c71f4ed8d88e3522c9105c55f530fae8f9188a2a8a21b6bfea72ece4650e"
+      }
+    },
+    {
+      "id": "AA001_S20261103",
+      "seed": 20261103,
+      "epoch": 50,
+      "run": "runs/experiments/AA001_S20261103",
+      "checkpoint_sha256": "ce5a967e4a547ab6d057deece90b5e37d7128da44313464004c30a9d50c9028c",
+      "source_hashes": {
+        "report.json": "b39c379afa2b8ac646d9c6443ad9e7037ace418ed5165ca0ed3d0ddad9bf1210",
+        "preflight.json": "2a2c84f1ecfbc3477a91639d0fcf3bc0749b27659f5338162c67ed92f369f0eb",
+        "hyp.yaml": "40062d7cb2db7c7c1268be211e3b53cc6970e32b1a5f4e8df9394b1e9970c0f8",
+        "opt.yaml": "f7e58e0764215e9bdd87de080cb09de250bc883b55234266d561375637e58e61",
+        "best_validation/metrics.json": "0e6540d93ed22ed7f63cac44a0c539e95ad29c659d2df63aec0171bf73e462b2"
+      }
+    }
+  ],
+  "manifest_sha256": "32a3b543871dd2b5338cfc68e50fafb65121879b422af5f72b25678ddd80d54c",
+  "environment": {
+    "python": "3.13.7 (main, Oct  5 2025, 15:19:32) [Clang 17.0.0 (clang-1700.3.19.1)]",
+    "executable": "/Users/mini_summer_x/.pyenv/versions/3.13.7/bin/python3",
+    "architecture": "arm64"
+  },
+  "packages": {
+    "torch": "2.14.0",
+    "torchvision": "0.29.0",
+    "numpy": "2.3.5",
+    "PyYAML": "6.0.3",
+    "opencv-python": "5.0.0.93",
+    "Pillow": "12.3.0",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pandas": "3.0.6",
+    "seaborn": "0.13.2",
+    "tensorboard": "2.20.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "study_id": "I001",
+  "historical_seed": 20261029,
+  "epochs": 60,
+  "trials": [
+    {
+      "trial_id": "I001_D_S20261102",
+      "base_experiment": "D001",
+      "seed": 20261102,
+      "mosaic": 1.0,
+      "run_dir": "runs/experiments/I001_D_S20261102"
+    },
+    {
+      "trial_id": "I001_H_S20261102",
+      "base_experiment": "H001",
+      "seed": 20261102,
+      "mosaic": 0.5,
+      "run_dir": "runs/experiments/I001_H_S20261102"
+    },
+    {
+      "trial_id": "I001_H_S20261103",
+      "base_experiment": "H001",
+      "seed": 20261103,
+      "mosaic": 0.5,
+      "run_dir": "runs/experiments/I001_H_S20261103"
+    },
+    {
+      "trial_id": "I001_D_S20261103",
+      "base_experiment": "D001",
+      "seed": 20261103,
+      "mosaic": 1.0,
+      "run_dir": "runs/experiments/I001_D_S20261103"
+    }
+  ]
+}

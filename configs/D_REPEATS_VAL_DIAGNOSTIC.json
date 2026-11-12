@@ -1,0 +1,35 @@
+{
+  "study_id": "D_REPEAT_VAL_DIAGNOSTIC",
+  "model_role": "EMA",
+  "split": "val",
+  "images": 120,
+  "truth_boxes": 244,
+  "image_size": 640,
+  "batch_size": 2,
+  "workers": 0,
+  "device": "mps",
+  "precision": "FP32",
+  "candidate_conf": 0.001,
+  "nms_iou": 0.6,
+  "matrix_conf": 0.25,
+  "matrix_iou": 0.45,
+  "v5_metric": false,
+  "trials": [
+    {
+      "trial_id": "I001_D_S20261102",
+      "seed": 20261102,
+      "source_run": "runs/experiments/I001_D_S20261102",
+      "checkpoint": "runs/experiments/I001_D_S20261102/weights/best.pt",
+      "checkpoint_sha256": "d69148305046bd2ce5aadf002b6618845c392afb84f57adc41ab20113921f5f7",
+      "epoch_1based": 58
+    },
+    {
+      "trial_id": "I001_D_S20261103",
+      "seed": 20261103,
+      "source_run": "runs/experiments/I001_D_S20261103",
+      "checkpoint": "runs/experiments/I001_D_S20261103/weights/best.pt",
+      "checkpoint_sha256": "f89f7c5266270a6bcf371e43929d7159f0b4155452e4a4c19b0b1b2036a13a39",
+      "epoch_1based": 48
+    }
+  ]
+}

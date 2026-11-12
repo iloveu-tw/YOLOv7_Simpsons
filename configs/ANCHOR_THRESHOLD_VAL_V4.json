@@ -1,0 +1,19 @@
+{
+  "trials": {
+    "AO001": 3.0,
+    "AP001": 5.0
+  },
+  "epochs": 60,
+  "seed": 20261029,
+  "reference": "AL001",
+  "reference_sha256": {
+    "preflight.json": "4411d507d4513ee46a8a6c58bd678314a441c8eb3a8e6571aefcf199d4a5318c",
+    "report.json": "0fa4db74d8a2f34f971790e68127bd59edebbb48fb5ccc6e6235bd52aefcb3ec",
+    "opt.yaml": "fa8c851595c14f15ad73375c384402a26fdf241376e255656d42f8aa874b7652",
+    "hyp.yaml": "40062d7cb2db7c7c1268be211e3b53cc6970e32b1a5f4e8df9394b1e9970c0f8",
+    "hyp.effective.yaml": "0bc51351325ad49f30f2058183ded59555a7c24c08467b1b4c1d75ccd6f5780e",
+    "anchors.effective.json": "2785be5c680ff7e420f0c90772b46181f760248e4f15bdb2bd7968f842a6c12e"
+  },
+  "metrics_old_sha256": "0c1029597eb0c15cab75122b9f96004973eb2f7f23254a7cebfbc4e7497fd13f",
+  "metrics_new_sha256": "4ea58ab29aa624b7ee6f4bd7156b20f634295b249465fdec015288eb2bb6047f"
+}

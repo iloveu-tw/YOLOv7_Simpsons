@@ -1,0 +1,37 @@
+{
+  "population": 2469,
+  "sample_size": 200,
+  "review_status": "Codex 視覺初審，尚未小組覆核，非框真值或正式選集",
+  "coappearance_ge2": {
+    "no": 140,
+    "yes": 53,
+    "uncertain": 7
+  },
+  "selection_triage": {
+    "supplement": 34,
+    "hold": 59,
+    "exclude": 82,
+    "priority": 25
+  },
+  "confirmed_images_by_class": {
+    "homer_simpson": 76,
+    "marge_simpson": 49,
+    "bart_simpson": 51,
+    "lisa_simpson": 34,
+    "maggie_simpson": 32
+  },
+  "candidate_images_by_class": {
+    "homer_simpson": 40,
+    "marge_simpson": 27,
+    "bart_simpson": 28,
+    "lisa_simpson": 20,
+    "maggie_simpson": 17
+  },
+  "input_sha256": {
+    "reports/private/S1_2026-10-23_review200_manifest.json": "07df88899dbad9f965e218507ee0d37f7a221c8f9d9c8c17207ee1969705a9ae",
+    "reports/private/S1_2026-10-22_random100_review.csv": "f91aebaf28b70bcdacb12dfe9c834c19c32eeccd94845bc0a37805a104fe9091",
+    "reports/private/S1_2026-10-23_review200_new_observations.json": "bda0145c67777b2febbce8168e22a2c394aed44e9438271a3058684fe94b14e7"
+  },
+  "verified_images": 200,
+  "errors": []
+}

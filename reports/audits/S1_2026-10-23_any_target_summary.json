@@ -1,0 +1,23 @@
+{
+  "policy": "確認任一五主角出現即先列入，品質及形式註記不作本輪排除條件",
+  "sample_size": 200,
+  "inclusion_counts": {
+    "include": 104,
+    "not_confirmed": 84,
+    "pending_identity": 12
+  },
+  "included_by_class": {
+    "homer_simpson": 76,
+    "marge_simpson": 49,
+    "bart_simpson": 51,
+    "lisa_simpson": 34,
+    "maggie_simpson": 32
+  },
+  "confirmed_ge2_images": 53,
+  "confirmed_all5_images": 17,
+  "coappearance_pending_images": 7,
+  "identity_pending_images": 29,
+  "source_sha256": "ff91cf4c594ee03056c3a200dd57d067e5be207c722a40f32370193054c08335",
+  "status": "視覺初審候選，非正式訓練集或標框真值",
+  "errors": []
+}
