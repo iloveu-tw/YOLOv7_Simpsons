@@ -1,0 +1,4 @@
+split,images,boxes,empty_txt
+train v5,560,913,60
+val v4,120,246,12
+test v5,120,193,13

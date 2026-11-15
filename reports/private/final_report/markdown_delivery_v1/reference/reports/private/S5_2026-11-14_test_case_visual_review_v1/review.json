@@ -1,0 +1,117 @@
+{
+  "status": "COMPLETED_VISUAL_AND_RECORD_REVIEW",
+  "cases": [
+    {
+      "frame": 38,
+      "sample_id": "1617",
+      "title": "五位主角均偵測正確，但Maggie有重複框",
+      "observed": "五位主角正面同框；左側另有爺爺，非本任務五類，不以爺爺未框當漏標。Marge頭髮與部分角色身體接近畫面邊緣。",
+      "caption": "五位主角都與人工真值成功配對；Maggie另外多出一個較小的重複框，因此是五位皆抓到、有重複誤報的成功案例，而非完全零錯誤。",
+      "counts": {
+        "truths": 5,
+        "correct": 5,
+        "wrong_class": 0,
+        "unmatched": 0,
+        "background_FP": 1
+      },
+      "talk": "這張圖五位主角都有抓到，旁邊的爺爺不是我們的目標類別。仔細看Maggie還多了一個重複框，所以我們會說五位都有找對，但不把它說成完全零錯誤。",
+      "caution": "Maggie第二框conf0.2545略高於固定.25，列為未匹配預測；不為了讓展示更漂亮而調高test門檻。",
+      "image": "data/datasets/simpsons800_split_v1/images/test/51c5d33c5d19703e206240fa0a43f7415c9efb5a5deda2211d4d346dac5a1c7b.jpg",
+      "image_sha256": "51c5d33c5d19703e206240fa0a43f7415c9efb5a5deda2211d4d346dac5a1c7b",
+      "label_sha256": "01b4fe321be854ec306c0423f4ed2f6b732359dccc295a5ed9871f9c30c8508d",
+      "role_presence": [
+        "Homer",
+        "Marge",
+        "Bart",
+        "Lisa",
+        "Maggie"
+      ],
+      "visual_status": "REVIEWED_BY_CODEX_HUMAN_LABELS_UNCHANGED"
+    },
+    {
+      "frame": 40,
+      "sample_id": "1836",
+      "title": "遠景背影場景：五位主角皆未達展示門檻",
+      "observed": "五位主角背向鏡頭走向夕陽；整體畫面模糊。Maggie由Marge抱著、可見區域小，角色面部特徵不明顯。",
+      "caption": "人工標註有五位主角，但conf>0.25下沒有任何預測框，因此五位都未匹配。Lisa有conf約0.00283、IoU約0.8405的低信心候選，仍不符合固定展示門檻。",
+      "counts": {
+        "truths": 5,
+        "correct": 0,
+        "wrong_class": 0,
+        "unmatched": 5,
+        "background_FP": 0
+      },
+      "talk": "這張圖是背影、遠景，而且畫面模糊。左邊是人工框，右邊在固定門檻下完全沒有框，五位都漏掉了。這能呈現目前模型的限制；但一張圖不能證明究竟是哪個因素造成失敗。",
+      "caution": "背影、模糊及Maggie可見範圍小是可觀察條件，不是經對照實驗證實的原因；不以本圖降低conf。",
+      "image": "data/datasets/simpsons800_split_v1/images/test/59b3b5df4bb3e4cbe557b61f2360e9529a198303e9dbed375fc42d7aeb2f9344.jpg",
+      "image_sha256": "59b3b5df4bb3e4cbe557b61f2360e9529a198303e9dbed375fc42d7aeb2f9344",
+      "label_sha256": "e73e069f36a4bf9ed1ed05af165e6d18656d44cd99acae40b422f35fbf07d54b",
+      "role_presence": [
+        "Homer",
+        "Marge",
+        "Bart",
+        "Lisa",
+        "Maggie"
+      ],
+      "visual_status": "REVIEWED_BY_CODEX_HUMAN_LABELS_UNCHANGED"
+    },
+    {
+      "frame": 47,
+      "sample_id": "456",
+      "title": "Bart同時被判為Homer與Bart，產生類別競爭",
+      "observed": "Bart位於前景，尖髮可辨識；畫面偏灰、昏暗，臉部表情明顯變形。左側另有人物，非五位主角之一。",
+      "caption": "同一個Bart附近保留Homer框(conf0.9225、IoU0.9776)與Bart框(conf0.3205、IoU0.9326)。固定矩陣依IoU一對一配對，將真值配給Homer，Bart框成為未匹配預測。不是完全沒有Bart候選。",
+      "counts": {
+        "truths": 1,
+        "correct": 0,
+        "wrong_class": 1,
+        "unmatched": 0,
+        "background_FP": 1
+      },
+      "talk": "這張其實有輸出Bart，但同一位置還輸出一個信心更高的Homer。按照固定矩陣的重疊配對規則，這個真值被配給Homer，另一個Bart框就算未匹配預測。這呈現的是類別競爭，不能說模型完全沒有找到Bart。",
+      "caution": "矩陣按IoU配對，不是按信心挑選；本例Homer的信心和IoU都較高。class-aware NMS可留下不同類別的重疊框。偏灰／變形不等於已證實錯認原因。",
+      "image": "data/datasets/simpsons800_split_v1/images/test/667f520a89d1472a5a179709da02991cb7cd5357313709f14a7178525daab773.jpg",
+      "image_sha256": "667f520a89d1472a5a179709da02991cb7cd5357313709f14a7178525daab773",
+      "label_sha256": "dc9a7c43e8b98f37c969d8d82a64843bf7511120c6d014db45b9dc92daa07ff0",
+      "role_presence": [
+        "Bart"
+      ],
+      "visual_status": "REVIEWED_BY_CODEX_HUMAN_LABELS_UNCHANGED"
+    }
+  ],
+  "stats": {
+    "batch_images": 3,
+    "new_unique_images": 0,
+    "cumulative_unique_images": 120,
+    "batch_role_image_counts": {
+      "Homer": 2,
+      "Marge": 2,
+      "Bart": 3,
+      "Lisa": 2,
+      "Maggie": 2
+    },
+    "batch_any_target": 3,
+    "batch_at_least_two_roles": 2,
+    "batch_all_five_roles": 2,
+    "batch_identity_pending": 0,
+    "batch_cooccurrence_pending": 0,
+    "cumulative_role_image_counts": {
+      "Homer": 64,
+      "Marge": 37,
+      "Bart": 43,
+      "Lisa": 33,
+      "Maggie": 15
+    },
+    "cumulative_any_target": 107,
+    "cumulative_at_least_two_roles": 44,
+    "cumulative_all_five_roles": 8,
+    "cumulative_identity_pending": 0,
+    "cumulative_cooccurrence_pending": 0
+  },
+  "new_model_or_GPU_executed": false,
+  "labels_changed": false,
+  "thresholds_changed": false,
+  "browser_layout_verified": false,
+  "source_run": "runs/evaluations/AA001_test_v5_final_2026-11-14_v1",
+  "source_per_image_sha256": "717952a0fea11df24a46ec2c7b7c12724c5f2766a94b52c5ee4cbc3e4d3ac9b4"
+}

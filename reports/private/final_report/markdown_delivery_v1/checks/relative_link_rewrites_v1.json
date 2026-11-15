@@ -1,0 +1,774 @@
+{
+  "rewrites": [
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md",
+      "after": "reference/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/REPORT.md",
+      "after": "reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/REPORT.md"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json",
+      "after": "reference/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1/SURVEY_摘要與實驗對照.md",
+      "after": "reference/reports/private/literature/2026-11-13_v1/SURVEY_%E6%91%98%E8%A6%81%E8%88%87%E5%AF%A6%E9%A9%97%E5%B0%8D%E7%85%A7.md"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1/sources.json",
+      "after": "reference/reports/private/literature/2026-11-13_v1/sources.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S3_2026-10-29_test_audit_v2/split800_corrected.csv",
+      "after": "reference/reports/private/S3_2026-10-29_test_audit_v2/split800_corrected.csv"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/annotations/exports/test120_yolo_2026-11-14_v5/manifest.json",
+      "after": "reference/annotations/exports/test120_yolo_2026-11-14_v5/manifest.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/annotations/exports/val120_yolo_2026-11-12_v4/manifest.json",
+      "after": "reference/annotations/exports/val120_yolo_2026-11-12_v4/manifest.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/preflight.json",
+      "after": "reference/runs/experiments/AA001/preflight.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/hyp.yaml",
+      "after": "reference/runs/experiments/AA001/hyp.yaml"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/hyp.effective.yaml",
+      "after": "reference/runs/experiments/AA001/hyp.effective.yaml"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md",
+      "after": "reference/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-08_AA_repeats_review_v1/paired_summary.json",
+      "after": "reference/reports/private/S4_2026-11-08_AA_repeats_review_v1/paired_summary.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md",
+      "after": "reference/reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/utils/loss.py",
+      "after": "reference/vendor/yolov7/utils/loss.py"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src/se_p3_runtime.py",
+      "after": "reference/src/se_p3_runtime.py"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md",
+      "after": "reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1/paired_summary.json",
+      "after": "reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/paired_summary.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_integration_review_v1/REPORT.md",
+      "after": "reference/reports/private/S4_2026-11-14_SE_third_seed_integration_review_v1/REPORT.md"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_AAAQ_val_comparison_v1/summary.json",
+      "after": "reference/reports/private/S4_2026-11-14_AAAQ_val_comparison_v1/summary.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/diagnostics/AA001_val_v4_reeval_2026-11-12_v1/AA001/validation_metrics.json",
+      "after": "reference/runs/diagnostics/AA001_val_v4_reeval_2026-11-12_v1/AA001/validation_metrics.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/configs/AA001_FINAL_TEST_V5.json",
+      "after": "reference/configs/AA001_FINAL_TEST_V5.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/training/training_registry.json",
+      "after": "reference/reports/private/training/training_registry.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/training/hyperparameter_guide.json",
+      "after": "reference/reports/private/training/hyperparameter_guide.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/docs/ANNOTATION_GUIDELINES.md",
+      "after": "reference/docs/ANNOTATION_GUIDELINES.md"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src/val_diagnostic_records.py",
+      "after": "reference/src/val_diagnostic_records.py"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/data/datasets/simpsons800_split_v1/images/train/41b3bc3c0c243c4aee3cc53b07b22dbb2c525c17aae78b6da0912f493f4f4c9d.jpg",
+      "after": "figures/P02_task_goals_F01_v1.jpg"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-10-30_A001_review_v1/REPORT.md",
+      "after": "reference/reports/private/S4_2026-10-30_A001_review_v1/REPORT.md"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/best_validation/metrics.json",
+      "after": "reference/runs/experiments/AA001/best_validation/metrics.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AJ001/best_validation/metrics.json",
+      "after": "reference/runs/experiments/AJ001/best_validation/metrics.json"
+    },
+    {
+      "document": "SOURCE_INDEX.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AK001/best_validation/metrics.json",
+      "after": "reference/runs/experiments/AK001/best_validation/metrics.json"
+    },
+    {
+      "document": "figures/P06_yolov7_platform_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1/SURVEY_摘要與實驗對照.md",
+      "after": "../reference/reports/private/literature/2026-11-13_v1/SURVEY_%E6%91%98%E8%A6%81%E8%88%87%E5%AF%A6%E9%A9%97%E5%B0%8D%E7%85%A7.md"
+    },
+    {
+      "document": "figures/P06_yolov7_platform_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/preflight.json",
+      "after": "../reference/runs/experiments/AA001/preflight.json"
+    },
+    {
+      "document": "figures/P06_yolov7_platform_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/configs/AA001_FINAL_TEST_V5.json",
+      "after": "../reference/configs/AA001_FINAL_TEST_V5.json"
+    },
+    {
+      "document": "figures/P02_task_goals_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md",
+      "after": "../reference/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md"
+    },
+    {
+      "document": "figures/P02_task_goals_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json",
+      "after": "../reference/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json"
+    },
+    {
+      "document": "figures/P02_task_goals_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/preflight.json",
+      "after": "../reference/runs/experiments/AA001/preflight.json"
+    },
+    {
+      "document": "figures/P02_task_goals_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/data/datasets/simpsons800_split_v1/images/train/41b3bc3c0c243c4aee3cc53b07b22dbb2c525c17aae78b6da0912f493f4f4c9d.jpg",
+      "after": "P02_task_goals_F01_v1.jpg"
+    },
+    {
+      "document": "figures/P18_experience_limits_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "figures/P18_experience_limits_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md"
+    },
+    {
+      "document": "figures/P18_experience_limits_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-10-30_A001_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-10-30_A001_review_v1/REPORT.md"
+    },
+    {
+      "document": "figures/P18_experience_limits_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md",
+      "after": "../reference/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md"
+    },
+    {
+      "document": "figures/P07_tuning_overview_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/training/training_registry.json",
+      "after": "../reference/reports/private/training/training_registry.json"
+    },
+    {
+      "document": "figures/P07_tuning_overview_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/training/hyperparameter_guide.json",
+      "after": "../reference/reports/private/training/hyperparameter_guide.json"
+    },
+    {
+      "document": "figures/P07_tuning_overview_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md"
+    },
+    {
+      "document": "figures/P01_cover_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md",
+      "after": "../reference/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md"
+    },
+    {
+      "document": "figures/P01_cover_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "figures/P01_cover_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md"
+    },
+    {
+      "document": "figures/P08_cls_decision_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md"
+    },
+    {
+      "document": "figures/P08_cls_decision_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/hyp.yaml",
+      "after": "../reference/runs/experiments/AA001/hyp.yaml"
+    },
+    {
+      "document": "figures/P08_cls_decision_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/hyp.effective.yaml",
+      "after": "../reference/runs/experiments/AA001/hyp.effective.yaml"
+    },
+    {
+      "document": "figures/P13_candidate_selection_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_AAAQ_val_comparison_v1/summary.json",
+      "after": "../reference/reports/private/S4_2026-11-14_AAAQ_val_comparison_v1/summary.json"
+    },
+    {
+      "document": "figures/P13_candidate_selection_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/configs/AA001_FINAL_TEST_V5.json",
+      "after": "../reference/configs/AA001_FINAL_TEST_V5.json"
+    },
+    {
+      "document": "figures/P13_candidate_selection_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/diagnostics/AA001_val_v4_reeval_2026-11-12_v1/AA001/validation_metrics.json",
+      "after": "../reference/runs/diagnostics/AA001_val_v4_reeval_2026-11-12_v1/AA001/validation_metrics.json"
+    },
+    {
+      "document": "figures/P14_test_results_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "figures/P14_test_results_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/configs/AA001_FINAL_TEST_V5.json",
+      "after": "../reference/configs/AA001_FINAL_TEST_V5.json"
+    },
+    {
+      "document": "figures/P16_case_missed_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json",
+      "after": "../reference/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json"
+    },
+    {
+      "document": "figures/P16_case_missed_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "figures/P15_case_success_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json",
+      "after": "../reference/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json"
+    },
+    {
+      "document": "figures/P15_case_success_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "figures/P03_dataset_split_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S3_2026-10-29_test_audit_v2/split800_corrected.csv",
+      "after": "../reference/reports/private/S3_2026-10-29_test_audit_v2/split800_corrected.csv"
+    },
+    {
+      "document": "figures/P03_dataset_split_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/annotations/exports/test120_yolo_2026-11-14_v5/manifest.json",
+      "after": "../reference/annotations/exports/test120_yolo_2026-11-14_v5/manifest.json"
+    },
+    {
+      "document": "figures/P03_dataset_split_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/preflight.json",
+      "after": "../reference/runs/experiments/AA001/preflight.json"
+    },
+    {
+      "document": "figures/P11_se_implementation_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src/se_p3_runtime.py",
+      "after": "../reference/src/se_p3_runtime.py"
+    },
+    {
+      "document": "figures/P11_se_implementation_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md"
+    },
+    {
+      "document": "figures/P11_se_implementation_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_integration_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-14_SE_third_seed_integration_review_v1/REPORT.md"
+    },
+    {
+      "document": "figures/P09_focal_loss_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md"
+    },
+    {
+      "document": "figures/P09_focal_loss_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1/SURVEY_摘要與實驗對照.md",
+      "after": "../reference/reports/private/literature/2026-11-13_v1/SURVEY_%E6%91%98%E8%A6%81%E8%88%87%E5%AF%A6%E9%A9%97%E5%B0%8D%E7%85%A7.md"
+    },
+    {
+      "document": "figures/P09_focal_loss_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/utils/loss.py",
+      "after": "../reference/vendor/yolov7/utils/loss.py"
+    },
+    {
+      "document": "figures/P10_se_principle_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1/SURVEY_摘要與實驗對照.md",
+      "after": "../reference/reports/private/literature/2026-11-13_v1/SURVEY_%E6%91%98%E8%A6%81%E8%88%87%E5%AF%A6%E9%A9%97%E5%B0%8D%E7%85%A7.md"
+    },
+    {
+      "document": "figures/P10_se_principle_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src/se_p3_runtime.py",
+      "after": "../reference/src/se_p3_runtime.py"
+    },
+    {
+      "document": "figures/P04_annotation_review_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/docs/ANNOTATION_GUIDELINES.md",
+      "after": "../reference/docs/ANNOTATION_GUIDELINES.md"
+    },
+    {
+      "document": "figures/P04_annotation_review_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/annotations/exports/test120_yolo_2026-11-14_v5/manifest.json",
+      "after": "../reference/annotations/exports/test120_yolo_2026-11-14_v5/manifest.json"
+    },
+    {
+      "document": "figures/P04_annotation_review_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json",
+      "after": "../reference/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json"
+    },
+    {
+      "document": "figures/P17_case_confusion_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json",
+      "after": "../reference/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json"
+    },
+    {
+      "document": "figures/P17_case_confusion_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "figures/P17_case_confusion_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src/val_diagnostic_records.py",
+      "after": "../reference/src/val_diagnostic_records.py"
+    },
+    {
+      "document": "figures/P20_references_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1/SURVEY_摘要與實驗對照.md",
+      "after": "../reference/reports/private/literature/2026-11-13_v1/SURVEY_%E6%91%98%E8%A6%81%E8%88%87%E5%AF%A6%E9%A9%97%E5%B0%8D%E7%85%A7.md"
+    },
+    {
+      "document": "figures/P20_references_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S3_2026-10-29_test_audit_v2/split800_corrected.csv",
+      "after": "../reference/reports/private/S3_2026-10-29_test_audit_v2/split800_corrected.csv"
+    },
+    {
+      "document": "figures/P19_conclusion_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md"
+    },
+    {
+      "document": "figures/P19_conclusion_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md"
+    },
+    {
+      "document": "figures/P19_conclusion_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md"
+    },
+    {
+      "document": "figures/P19_conclusion_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "figures/P05_evaluation_protocol_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/configs/AA001_FINAL_TEST_V5.json",
+      "after": "../reference/configs/AA001_FINAL_TEST_V5.json"
+    },
+    {
+      "document": "figures/P05_evaluation_protocol_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/preflight.json",
+      "after": "../reference/runs/experiments/AA001/preflight.json"
+    },
+    {
+      "document": "figures/P05_evaluation_protocol_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "figures/P12_se_results_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md"
+    },
+    {
+      "document": "figures/P12_se_results_figures_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1/paired_summary.json",
+      "after": "../reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/paired_summary.json"
+    },
+    {
+      "document": "pages/P09_focal_loss_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md"
+    },
+    {
+      "document": "pages/P09_focal_loss_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1/SURVEY_摘要與實驗對照.md",
+      "after": "../reference/reports/private/literature/2026-11-13_v1/SURVEY_%E6%91%98%E8%A6%81%E8%88%87%E5%AF%A6%E9%A9%97%E5%B0%8D%E7%85%A7.md"
+    },
+    {
+      "document": "pages/P09_focal_loss_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/utils/loss.py",
+      "after": "../reference/vendor/yolov7/utils/loss.py"
+    },
+    {
+      "document": "pages/P11_se_implementation_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src/se_p3_runtime.py",
+      "after": "../reference/src/se_p3_runtime.py"
+    },
+    {
+      "document": "pages/P11_se_implementation_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md"
+    },
+    {
+      "document": "pages/P11_se_implementation_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_integration_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-14_SE_third_seed_integration_review_v1/REPORT.md"
+    },
+    {
+      "document": "pages/P04_annotation_review_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/docs/ANNOTATION_GUIDELINES.md",
+      "after": "../reference/docs/ANNOTATION_GUIDELINES.md"
+    },
+    {
+      "document": "pages/P04_annotation_review_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/annotations/exports/test120_yolo_2026-11-14_v5/manifest.json",
+      "after": "../reference/annotations/exports/test120_yolo_2026-11-14_v5/manifest.json"
+    },
+    {
+      "document": "pages/P04_annotation_review_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json",
+      "after": "../reference/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json"
+    },
+    {
+      "document": "pages/P10_se_principle_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1/SURVEY_摘要與實驗對照.md",
+      "after": "../reference/reports/private/literature/2026-11-13_v1/SURVEY_%E6%91%98%E8%A6%81%E8%88%87%E5%AF%A6%E9%A9%97%E5%B0%8D%E7%85%A7.md"
+    },
+    {
+      "document": "pages/P10_se_principle_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src/se_p3_runtime.py",
+      "after": "../reference/src/se_p3_runtime.py"
+    },
+    {
+      "document": "pages/P17_case_confusion_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json",
+      "after": "../reference/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json"
+    },
+    {
+      "document": "pages/P17_case_confusion_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "pages/P17_case_confusion_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src/val_diagnostic_records.py",
+      "after": "../reference/src/val_diagnostic_records.py"
+    },
+    {
+      "document": "pages/P20_references_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1/YOLOv7_CVPR2023.pdf",
+      "after": "../reference/reports/private/literature/2026-11-13_v1/YOLOv7_CVPR2023.pdf"
+    },
+    {
+      "document": "pages/P20_references_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1/Focal_Loss_ICCV2017.pdf",
+      "after": "../reference/reports/private/literature/2026-11-13_v1/Focal_Loss_ICCV2017.pdf"
+    },
+    {
+      "document": "pages/P20_references_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1/SE_CVPR2018.pdf",
+      "after": "../reference/reports/private/literature/2026-11-13_v1/SE_CVPR2018.pdf"
+    },
+    {
+      "document": "pages/P20_references_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1/SURVEY_摘要與實驗對照.md",
+      "after": "../reference/reports/private/literature/2026-11-13_v1/SURVEY_%E6%91%98%E8%A6%81%E8%88%87%E5%AF%A6%E9%A9%97%E5%B0%8D%E7%85%A7.md"
+    },
+    {
+      "document": "pages/P20_references_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S3_2026-10-29_test_audit_v2/split800_corrected.csv",
+      "after": "../reference/reports/private/S3_2026-10-29_test_audit_v2/split800_corrected.csv"
+    },
+    {
+      "document": "pages/P05_evaluation_protocol_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/configs/AA001_FINAL_TEST_V5.json",
+      "after": "../reference/configs/AA001_FINAL_TEST_V5.json"
+    },
+    {
+      "document": "pages/P05_evaluation_protocol_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/preflight.json",
+      "after": "../reference/runs/experiments/AA001/preflight.json"
+    },
+    {
+      "document": "pages/P05_evaluation_protocol_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "pages/P19_conclusion_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md"
+    },
+    {
+      "document": "pages/P19_conclusion_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md"
+    },
+    {
+      "document": "pages/P19_conclusion_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md"
+    },
+    {
+      "document": "pages/P19_conclusion_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "pages/P12_se_results_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md"
+    },
+    {
+      "document": "pages/P12_se_results_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1/paired_summary.json",
+      "after": "../reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/paired_summary.json"
+    },
+    {
+      "document": "pages/P02_task_goals_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md",
+      "after": "../reference/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md"
+    },
+    {
+      "document": "pages/P02_task_goals_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json",
+      "after": "../reference/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json"
+    },
+    {
+      "document": "pages/P02_task_goals_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/preflight.json",
+      "after": "../reference/runs/experiments/AA001/preflight.json"
+    },
+    {
+      "document": "pages/P02_task_goals_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/data/datasets/simpsons800_split_v1/images/train/41b3bc3c0c243c4aee3cc53b07b22dbb2c525c17aae78b6da0912f493f4f4c9d.jpg",
+      "after": "../figures/P02_task_goals_F01_v1.jpg"
+    },
+    {
+      "document": "pages/P06_yolov7_platform_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1/SURVEY_摘要與實驗對照.md",
+      "after": "../reference/reports/private/literature/2026-11-13_v1/SURVEY_%E6%91%98%E8%A6%81%E8%88%87%E5%AF%A6%E9%A9%97%E5%B0%8D%E7%85%A7.md"
+    },
+    {
+      "document": "pages/P06_yolov7_platform_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/preflight.json",
+      "after": "../reference/runs/experiments/AA001/preflight.json"
+    },
+    {
+      "document": "pages/P06_yolov7_platform_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/configs/AA001_FINAL_TEST_V5.json",
+      "after": "../reference/configs/AA001_FINAL_TEST_V5.json"
+    },
+    {
+      "document": "pages/P18_experience_limits_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "pages/P18_experience_limits_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md"
+    },
+    {
+      "document": "pages/P18_experience_limits_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-10-30_A001_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-10-30_A001_review_v1/REPORT.md"
+    },
+    {
+      "document": "pages/P18_experience_limits_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md",
+      "after": "../reference/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md"
+    },
+    {
+      "document": "pages/P07_tuning_overview_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/training/training_registry.json",
+      "after": "../reference/reports/private/training/training_registry.json"
+    },
+    {
+      "document": "pages/P07_tuning_overview_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/training/hyperparameter_guide.json",
+      "after": "../reference/reports/private/training/hyperparameter_guide.json"
+    },
+    {
+      "document": "pages/P07_tuning_overview_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md"
+    },
+    {
+      "document": "pages/P01_cover_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md",
+      "after": "../reference/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md"
+    },
+    {
+      "document": "pages/P01_cover_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "pages/P01_cover_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md"
+    },
+    {
+      "document": "pages/P13_candidate_selection_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_AAAQ_val_comparison_v1/summary.json",
+      "after": "../reference/reports/private/S4_2026-11-14_AAAQ_val_comparison_v1/summary.json"
+    },
+    {
+      "document": "pages/P13_candidate_selection_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/configs/AA001_FINAL_TEST_V5.json",
+      "after": "../reference/configs/AA001_FINAL_TEST_V5.json"
+    },
+    {
+      "document": "pages/P13_candidate_selection_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/diagnostics/AA001_val_v4_reeval_2026-11-12_v1/AA001/validation_metrics.json",
+      "after": "../reference/runs/diagnostics/AA001_val_v4_reeval_2026-11-12_v1/AA001/validation_metrics.json"
+    },
+    {
+      "document": "pages/P08_cls_decision_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md",
+      "after": "../reference/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md"
+    },
+    {
+      "document": "pages/P08_cls_decision_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/hyp.yaml",
+      "after": "../reference/runs/experiments/AA001/hyp.yaml"
+    },
+    {
+      "document": "pages/P08_cls_decision_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/hyp.effective.yaml",
+      "after": "../reference/runs/experiments/AA001/hyp.effective.yaml"
+    },
+    {
+      "document": "pages/P14_test_results_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "pages/P14_test_results_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/configs/AA001_FINAL_TEST_V5.json",
+      "after": "../reference/configs/AA001_FINAL_TEST_V5.json"
+    },
+    {
+      "document": "pages/P16_case_missed_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json",
+      "after": "../reference/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json"
+    },
+    {
+      "document": "pages/P16_case_missed_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "pages/P03_dataset_split_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S3_2026-10-29_test_audit_v2/split800_corrected.csv",
+      "after": "../reference/reports/private/S3_2026-10-29_test_audit_v2/split800_corrected.csv"
+    },
+    {
+      "document": "pages/P03_dataset_split_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/annotations/exports/test120_yolo_2026-11-14_v5/manifest.json",
+      "after": "../reference/annotations/exports/test120_yolo_2026-11-14_v5/manifest.json"
+    },
+    {
+      "document": "pages/P03_dataset_split_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/preflight.json",
+      "after": "../reference/runs/experiments/AA001/preflight.json"
+    },
+    {
+      "document": "pages/P15_case_success_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json",
+      "after": "../reference/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json"
+    },
+    {
+      "document": "pages/P15_case_success_content_v1.md",
+      "before": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "after": "../reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json"
+    },
+    {
+      "document": "checks/initial_drafts_before_final_structure_v1/figures/P02_task_goals_figures_v1.md",
+      "before": "P02_task_goals_F01_v1.jpg",
+      "after": "../../../figures/P02_task_goals_F01_v1.jpg"
+    },
+    {
+      "document": "checks/initial_drafts_before_final_structure_v1/pages/P02_task_goals_content_v1.md",
+      "before": "../figures/P02_task_goals_F01_v1.jpg",
+      "after": "../../../figures/P02_task_goals_F01_v1.jpg"
+    },
+    {
+      "document": "checks/history_before_delivery_status/docs/TECHNICAL_MANUAL.md",
+      "before": "worklog/CLOSEOUT_2026-10-28.md",
+      "after": "../../../reference/docs/worklog/CLOSEOUT_2026-10-28.md"
+    },
+    {
+      "document": "checks/history_before_delivery_status/docs/worklog/TODO.md",
+      "before": "CLOSEOUT_2026-10-28.md",
+      "after": "../../../../reference/docs/worklog/CLOSEOUT_2026-10-28.md"
+    },
+    {
+      "document": "checks/history_before_delivery_status/docs/worklog/HANDOFF.md",
+      "before": "CLOSEOUT_2026-10-28.md",
+      "after": "../../../../reference/docs/worklog/CLOSEOUT_2026-10-28.md"
+    }
+  ]
+}

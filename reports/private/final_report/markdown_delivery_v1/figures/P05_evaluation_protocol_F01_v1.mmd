@@ -1,0 +1,10 @@
+flowchart LR
+  N0["train<br/>計算loss／更新權重"]
+  N1["val<br/>比較設定／fitness選EMA"]
+  N2["固定模型與門檻<br/>記錄權重SHA"]
+  N3["test<br/>只評估／零更新"]
+  N4["AP曲線<br/>conf .001／NMS .6"]
+  N5["矩陣與展示<br/>conf .25／match IoU .45"]
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3

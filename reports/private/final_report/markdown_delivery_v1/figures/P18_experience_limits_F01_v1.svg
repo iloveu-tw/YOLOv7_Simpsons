@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="684pt" height="394.872pt" viewBox="0 0 684 394.872" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-14T20:44:32.705420</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 394.872 
+L 684 394.872 
+L 684 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.984 164.13792 
+L 214.776 164.13792 
+L 214.776 76.81992 
+L 33.984 76.81992 
+z
+" clip-path="url(#p9d7767c585)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 254.952 164.13792 
+L 435.744 164.13792 
+L 435.744 76.81992 
+L 254.952 76.81992 
+z
+" clip-path="url(#p9d7767c585)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 475.92 164.13792 
+L 656.712 164.13792 
+L 656.712 76.81992 
+L 475.92 76.81992 
+z
+" clip-path="url(#p9d7767c585)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 475.92 321.31032 
+L 656.712 321.31032 
+L 656.712 233.99232 
+L 475.92 233.99232 
+z
+" clip-path="url(#p9d7767c585)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 254.952 321.31032 
+L 435.744 321.31032 
+L 435.744 233.99232 
+L 254.952 233.99232 
+z
+" clip-path="url(#p9d7767c585)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 33.984 321.31032 
+L 214.776 321.31032 
+L 214.776 233.99232 
+L 33.984 233.99232 
+z
+" clip-path="url(#p9d7767c585)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(85.38 118.46392)">人工身份判斷</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(72.38 131.85392)">程式稽核無法代替</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(312.848 118.46392)">版本與來源</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(287.966203 131.85392)">輸入／有效hyp分開</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(540.316 118.46392)">裝置驗收</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(499.184203 131.85392)">歷史PASS不當新版實測</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(518.391703 275.63632)">樣本與seed限制</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(508.646781 289.02632)">Maggie test僅15框</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(301.693391 275.63632)">歷史test曾暴露</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(299.848 289.02632)">不可稱全新盲測</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(78.88 275.63632)">個人分工與心得</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(65.88 289.02632)">待本人補充、不代填</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Heiti TC'; text-anchor: start; fill: #444444" x="20.592" y="378.9402" transform="rotate(-0 20.592 378.9402)">流程／概念示意；不是額外實驗結果。完整解釋與限制見同頁內容及講稿。</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 20px; font-family: 'Heiti TC'; text-anchor: middle" x="342" y="24.4" transform="rotate(-0 342 24.4)">實作經驗與結論邊界</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9d7767c585">
+   <rect x="7.2" y="38.4" width="669.6" height="349.272"/>
+  </clipPath>
+ </defs>
+</svg>

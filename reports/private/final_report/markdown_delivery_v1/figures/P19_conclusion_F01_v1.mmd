@@ -1,0 +1,12 @@
+flowchart LR
+  N0["cls三seed<br/>支持保留0.375"]
+  N1["Focal初篩<br/>本gamma1／2不採用"]
+  N2["SE三seed<br/>本單P3方案不採用"]
+  N3["同val候選取捨<br/>固定AA001 EMA58"]
+  N4["test嚴格AP68.69%<br/>保留錯誤與限制"]
+  N5["未來研究<br/>新增獨立資料與協定"]
+  N0 --> N3
+  N1 --> N3
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5

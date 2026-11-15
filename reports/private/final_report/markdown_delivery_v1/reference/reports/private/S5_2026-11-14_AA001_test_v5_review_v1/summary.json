@@ -1,0 +1,167 @@
+{
+  "status": "PASS_COMPLETED_REVIEWED",
+  "experiment": "AA001",
+  "seed": 20261029,
+  "best_EMA_epoch": 58,
+  "train_label_version": "v5",
+  "evaluation_split": "test",
+  "evaluation_label_version": "v5",
+  "images": 120,
+  "truth_boxes": 193,
+  "empty_images": 13,
+  "overall": [
+    0.9160587816610942,
+    0.8140581348444222,
+    0.8851655653239122,
+    0.6869470731627529
+  ],
+  "classes": [
+    {
+      "class_id": 0,
+      "class_name": "homer_simpson",
+      "ground_truth_instances": 65,
+      "precision": 0.951467317991192,
+      "recall": 0.9048687007317333,
+      "ap50": 0.9438247340037759,
+      "ap50_95": 0.7708884815396679
+    },
+    {
+      "class_id": 1,
+      "class_name": "marge_simpson",
+      "ground_truth_instances": 37,
+      "precision": 0.9141641236584445,
+      "recall": 0.8635613257076477,
+      "ap50": 0.8960362397086715,
+      "ap50_95": 0.72414497885004
+    },
+    {
+      "class_id": 2,
+      "class_name": "bart_simpson",
+      "ground_truth_instances": 43,
+      "precision": 0.9743577528156809,
+      "recall": 0.8836788296009119,
+      "ap50": 0.9423345281044082,
+      "ap50_95": 0.6996648826019878
+    },
+    {
+      "class_id": 3,
+      "class_name": "lisa_simpson",
+      "ground_truth_instances": 33,
+      "precision": 0.9374043221239977,
+      "recall": 0.8181818181818182,
+      "ap50": 0.903676218677817,
+      "ap50_95": 0.7834245603577283
+    },
+    {
+      "class_id": 4,
+      "class_name": "maggie_simpson",
+      "ground_truth_instances": 15,
+      "precision": 0.802900391716156,
+      "recall": 0.6,
+      "ap50": 0.7399561061248885,
+      "ap50_95": 0.45661246246434073
+    }
+  ],
+  "matrix_counts": [
+    [
+      60,
+      0,
+      1,
+      0,
+      0,
+      8
+    ],
+    [
+      1,
+      33,
+      0,
+      0,
+      0,
+      6
+    ],
+    [
+      0,
+      0,
+      38,
+      0,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      29,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      11,
+      6
+    ],
+    [
+      4,
+      4,
+      4,
+      4,
+      4,
+      0
+    ]
+  ],
+  "fixed_threshold_counts": {
+    "correct": 171,
+    "wrong_class": 2,
+    "unmatched": 20,
+    "background_FP": 28,
+    "Lisa_Maggie_confusion": 0,
+    "background_FP_on_empty_images": 1
+  },
+  "error_hints": {
+    "Homer": {
+      "same_class_overlap_candidate_below_matrix_conf": 3,
+      "no_same_class_overlap_candidate_at_ap_conf": 1
+    },
+    "Marge": {
+      "same_class_overlap_candidate_below_matrix_conf": 3,
+      "no_same_class_overlap_candidate_at_ap_conf": 1
+    },
+    "Bart": {
+      "same_class_overlap_candidate_below_matrix_conf": 3,
+      "no_same_class_overlap_candidate_at_ap_conf": 1
+    },
+    "Lisa": {
+      "same_class_overlap_candidate_below_matrix_conf": 3,
+      "same_class_high_conf_overlap_below_matrix_iou": 1
+    },
+    "Maggie": {
+      "same_class_overlap_candidate_below_matrix_conf": 3,
+      "no_same_class_overlap_candidate_at_ap_conf": 1
+    }
+  },
+  "val_v4_overall": [
+    0.8602203671005293,
+    0.7650095781725114,
+    0.8174614576245833,
+    0.6753619377999291
+  ],
+  "test_minus_val_percentage_points": [
+    5.5838414560564935,
+    4.904855667191088,
+    6.770410769932889,
+    1.1585135362823795
+  ],
+  "seconds": 22.584215584007325,
+  "wall_seconds": 22.583731,
+  "checkpoint_sha256": "32221a2909d79968830feae2a074f133c2b10ed335dad0e28c3b9051e5776d6b",
+  "fingerprint": "f4952566796832482ed32f7dce86479f52ac654d6c53bb63271931278f6bab97",
+  "optimizer_updates": 0,
+  "new_model_or_GPU_executed_by_agent": false,
+  "new_visual_review": false,
+  "historical_L001_test_evaluation_exists": true,
+  "test_used_for_retuning": false,
+  "canonical_training_files_changed": false
+}

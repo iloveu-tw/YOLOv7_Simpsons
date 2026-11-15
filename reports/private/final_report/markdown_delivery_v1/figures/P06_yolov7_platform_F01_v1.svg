@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="684pt" height="394.872pt" viewBox="0 0 684 394.872" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-14T20:44:32.464856</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 394.872 
+L 684 394.872 
+L 684 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.984 164.13792 
+L 214.776 164.13792 
+L 214.776 76.81992 
+L 33.984 76.81992 
+z
+" clip-path="url(#p53ce8523da)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 254.952 164.13792 
+L 435.744 164.13792 
+L 435.744 76.81992 
+L 254.952 76.81992 
+z
+" clip-path="url(#p53ce8523da)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 475.92 164.13792 
+L 656.712 164.13792 
+L 656.712 76.81992 
+L 475.92 76.81992 
+z
+" clip-path="url(#p53ce8523da)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 475.92 321.31032 
+L 656.712 321.31032 
+L 656.712 233.99232 
+L 475.92 233.99232 
+z
+" clip-path="url(#p53ce8523da)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 254.952 321.31032 
+L 435.744 321.31032 
+L 435.744 233.99232 
+L 254.952 233.99232 
+z
+" clip-path="url(#p53ce8523da)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 33.984 321.31032 
+L 214.776 321.31032 
+L 214.776 233.99232 
+L 33.984 233.99232 
+z
+" clip-path="url(#p53ce8523da)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(78.88 118.46392)">官方預訓練權重</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(68.687188 131.85392)">yolov7_training.pt</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(306.348 118.46392)">影像特徵抽取</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(299.848 131.85392)">原模型既有結構</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(514.316 118.46392)">不同尺度特徵融合</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(530.967172 131.85392)">P3／P4／P5</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(507.816 275.63632)">預測框／物件／類別</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(533.816 289.02632)">五角色任務</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(298.585578 275.63632)">本機MPS／FP32</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(299.458 289.02632)">不自動退回CPU</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(64.716094 275.63632)">CPU乾跑→合成GPU</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(78.88 289.02632)">版本指紋再驗收</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 216.772049 120.47892 
+Q 234.862317 120.47892 251.051928 120.47892 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 245.851928 117.87892 
+L 251.051928 120.47892 
+L 245.851928 123.07892 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 437.740049 120.47892 
+Q 455.830317 120.47892 472.019928 120.47892 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 466.819928 117.87892 
+L 472.019928 120.47892 
+L 466.819928 123.07892 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 566.316 166.137536 
+Q 566.316 199.064749 566.316 230.091305 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 568.916 224.891305 
+L 566.316 230.091305 
+L 563.716 224.891305 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Heiti TC'; text-anchor: start; fill: #444444" x="20.592" y="378.9402" transform="rotate(-0 20.592 378.9402)">流程／概念示意；不是額外實驗結果。完整解釋與限制見同頁內容及講稿。</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 20px; font-family: 'Heiti TC'; text-anchor: middle" x="342" y="24.4" transform="rotate(-0 342 24.4)">YOLOv7使用範圍與平台</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p53ce8523da">
+   <rect x="7.2" y="38.4" width="669.6" height="349.272"/>
+  </clipPath>
+ </defs>
+</svg>

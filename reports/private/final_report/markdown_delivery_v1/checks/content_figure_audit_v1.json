@@ -1,0 +1,118 @@
+{
+  "status": "PASS_CONTENT_FIGURE_SOURCE_LINKS",
+  "pages": 20,
+  "content_files": 20,
+  "figures_spec_files": 20,
+  "speech_files": 20,
+  "main_seconds": 1620,
+  "QA_buffer_seconds": 180,
+  "eight_sections_each_page": true,
+  "primary_images": 20,
+  "linked_images": 40,
+  "local_links_verified": 445,
+  "primary_image_sizes": {
+    "figures/P09_focal_loss_F01_v1.png": [
+      1546,
+      934
+    ],
+    "figures/P11_se_implementation_F01_v1.png": [
+      1710,
+      987
+    ],
+    "figures/P04_annotation_review_F01_v1.png": [
+      1710,
+      987
+    ],
+    "figures/P10_se_principle_F01_v1.png": [
+      1710,
+      987
+    ],
+    "figures/P17_case_confusion_F01_v1.png": [
+      2489,
+      1322
+    ],
+    "figures/P20_references_F01_v1.png": [
+      1710,
+      987
+    ],
+    "figures/P05_evaluation_protocol_F01_v1.png": [
+      1710,
+      987
+    ],
+    "figures/P19_conclusion_F01_v1.png": [
+      1710,
+      987
+    ],
+    "figures/P12_se_results_F01_v1.png": [
+      1685,
+      934
+    ],
+    "figures/P02_task_goals_F01_v1.jpg": [
+      640,
+      480
+    ],
+    "figures/P06_yolov7_platform_F01_v1.png": [
+      1710,
+      987
+    ],
+    "figures/P18_experience_limits_F01_v1.png": [
+      1710,
+      987
+    ],
+    "figures/P07_tuning_overview_F01_v1.png": [
+      1710,
+      987
+    ],
+    "figures/P01_cover_F01_v1.png": [
+      1710,
+      987
+    ],
+    "figures/P13_candidate_selection_F01_v1.png": [
+      2126,
+      866
+    ],
+    "figures/P08_cls_decision_F01_v1.png": [
+      1685,
+      934
+    ],
+    "figures/P14_test_results_F01_v1.png": [
+      1825,
+      934
+    ],
+    "figures/P16_case_missed_F01_v1.png": [
+      2489,
+      1614
+    ],
+    "figures/P03_dataset_split_F01_v1.png": [
+      1963,
+      923
+    ],
+    "figures/P15_case_success_F01_v1.png": [
+      2489,
+      1614
+    ]
+  },
+  "quantitative_chart_csv_files_verified": 6,
+  "source_files_verified": 32,
+  "copied_case_rects_and_images_unchanged": true,
+  "PNG_charts_visual_reviewed": 16,
+  "case_PNG_visual_reviewed": 3,
+  "PPT_layout_reviewed": false,
+  "rehearsal_completed": false,
+  "pending": [
+    "四人姓名／學號",
+    "實際分工／親身心得",
+    "實際報告排練語速與分工"
+  ],
+  "new_model_or_GPU": false,
+  "canonical_files_unchanged": {
+    "reports/private/training/training_registry.json": "b8065e76c3df49677805bd44ab0f50969de8e48115c4520527cf10587d33625e",
+    "reports/private/training/training_registry.csv": "e2980ff785eb76b22e4e7fea9125b26a64cc2ec32d79b5bd689be7facd42dc9b",
+    "reports/private/training/review_notes.json": "1559f0880a003cc85a68eea165fc22230f4b6e03780e48f0a667161eb6325091",
+    "reports/private/training/hyperparameter_guide.json": "d776aedf4964c22b2dcc7fc4cbd22f233f9f37ca2e183c114a0e820b0edcf03c",
+    "reports/private/training/五位主角歷史成績.md": "7bdf4728a5da3b8cb24867e8a12a81295bcdc4c2e6df42a7193384760ee86ee8",
+    "reports/private/training/訓練實驗總表.xlsx": "f0c338bf4425048cfc70250fcfda2e38967d42acc2aee5fe9705e7bd69f8313b",
+    "reports/private/training/五位主角訓練成績.xlsx": "5c4bb1b903eb9955851ca9a2467015289d06c44910f8e716bb25c3820455429f"
+  },
+  "protected_files_verified": 1480
+}

@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="684pt" height="394.872pt" viewBox="0 0 684 394.872" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-14T20:44:32.586164</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 394.872 
+L 684 394.872 
+L 684 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.984 164.13792 
+L 214.776 164.13792 
+L 214.776 76.81992 
+L 33.984 76.81992 
+z
+" clip-path="url(#p690e554f2d)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 254.952 164.13792 
+L 435.744 164.13792 
+L 435.744 76.81992 
+L 254.952 76.81992 
+z
+" clip-path="url(#p690e554f2d)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 475.92 164.13792 
+L 656.712 164.13792 
+L 656.712 76.81992 
+L 475.92 76.81992 
+z
+" clip-path="url(#p690e554f2d)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 475.92 321.31032 
+L 656.712 321.31032 
+L 656.712 233.99232 
+L 475.92 233.99232 
+z
+" clip-path="url(#p690e554f2d)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 254.952 321.31032 
+L 435.744 321.31032 
+L 435.744 233.99232 
+L 254.952 233.99232 
+z
+" clip-path="url(#p690e554f2d)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 33.984 321.31032 
+L 214.776 321.31032 
+L 214.776 233.99232 
+L 33.984 233.99232 
+z
+" clip-path="url(#p690e554f2d)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(69.959766 118.46392)">輸入X：256×H×W</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(72.38 131.85392)">不是人物身份標籤</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(319.348 118.46392)">全域平均</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(293.348 131.85392)">每通道一個摘要值</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(522.308969 118.46392)">降維：256→16</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(527.621703 131.85392)">無bias線性層</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(506.877563 275.63632)">ReLU→升維16→256</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(529.013109 289.02632)">再經sigmoid</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(305.645188 275.63632)">通道權重0～1</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(299.848 289.02632)">非空間位置遮罩</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(94.421094 275.63632)">權重乘回X</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(69.961797 289.02632)">保持H×W與通道數</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 216.772049 120.47892 
+Q 234.862317 120.47892 251.051928 120.47892 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 245.851928 117.87892 
+L 251.051928 120.47892 
+L 245.851928 123.07892 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 437.740049 120.47892 
+Q 455.830317 120.47892 472.019928 120.47892 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 466.819928 117.87892 
+L 472.019928 120.47892 
+L 466.819928 123.07892 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 566.316 166.137536 
+Q 566.316 199.064749 566.316 230.091305 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 568.916 224.891305 
+L 566.316 230.091305 
+L 563.716 224.891305 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 473.923951 277.65132 
+Q 455.833683 277.65132 439.644072 277.65132 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 444.844072 280.25132 
+L 439.644072 277.65132 
+L 444.844072 275.05132 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 252.955951 277.65132 
+Q 234.865683 277.65132 218.676072 277.65132 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 223.876072 280.25132 
+L 218.676072 277.65132 
+L 223.876072 275.05132 
+" style="fill: none; stroke: #354052; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Heiti TC'; text-anchor: start; fill: #444444" x="20.592" y="378.9402" transform="rotate(-0 20.592 378.9402)">流程／概念示意；不是額外實驗結果。完整解釋與限制見同頁內容及講稿。</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 20px; font-family: 'Heiti TC'; text-anchor: middle" x="342" y="24.4" transform="rotate(-0 342 24.4)">SE通道注意力｜本實作256→16→256</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p690e554f2d">
+   <rect x="7.2" y="38.4" width="669.6" height="349.272"/>
+  </clipPath>
+ </defs>
+</svg>

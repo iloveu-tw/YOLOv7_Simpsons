@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "figure": "F01_v2",
+  "date": "2026-11-15",
+  "Neck_range": "51–101",
+  "prediction_conversion": "RepConv 102–104",
+  "detection_head": "IDetect 105",
+  "three_inputs": [
+    [
+      102,
+      105
+    ],
+    [
+      103,
+      105
+    ],
+    [
+      104,
+      105
+    ]
+  ],
+  "v1_preserved": true,
+  "visual_check": "PASS",
+  "scope": "依功能區分；非YAML頂層欄位改動；105三尺度分別計算，非輸入特徵直接Concat",
+  "new_model_execution": false,
+  "sha256": {
+    "F01_standard_architecture_v2.png": "b5fd13f0c3a5f43e7c6413819012e05c6019b38bcd064a585dea08de55b7c7c0",
+    "F01_standard_architecture_v2.svg": "1e69a768caa9d7ff82fc10989f6f27ce9ece51ebe70159aa0bef7c5cd93d403e",
+    "draw_F01_v2.py": "3d54cd4e054e159ed314b1bbc37ffc62d6a5125fc21974908a2c4c7439b59f2a"
+  }
+}

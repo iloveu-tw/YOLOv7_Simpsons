@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-15",
+  "paper": {
+    "path": "../../reference/reports/private/literature/2026-11-13_v1/YOLOv7_CVPR2023.pdf",
+    "sha256": "ba3fd0635a412b726b2bdab6ec9c88254f9d40248eb4f6a4a8d1f46420ffa46d",
+    "edition": "CVF CVPR2023 accepted version",
+    "PDF_pages": 12,
+    "printed_pages": "7464–7475"
+  },
+  "local_sources": [
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/cfg/training/yolov7.yaml",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/cfg/training",
+      "original_relative_path": "vendor/yolov7/cfg/training/yolov7.yaml",
+      "destination": "reference/vendor/yolov7/cfg/training/yolov7.yaml",
+      "sha256": "da26e51313758a1c65f585ba84e75ab600225c7cbddfdee39bb44027f2277655",
+      "bytes": 3999,
+      "already_bundled": false
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/models/common.py",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/models",
+      "original_relative_path": "vendor/yolov7/models/common.py",
+      "destination": "reference/vendor/yolov7/models/common.py",
+      "sha256": "49b06b5390df6ad0150f54299abd62012715b95c6e5dd7c5df34d91e8b302e9c",
+      "bytes": 84388,
+      "already_bundled": false
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/models/yolo.py",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/models",
+      "original_relative_path": "vendor/yolov7/models/yolo.py",
+      "destination": "reference/vendor/yolov7/models/yolo.py",
+      "sha256": "35a9e61ea6a1b835a206e0240b2675c0e794223334bcd184ecae02dbdb8242bb",
+      "bytes": 40450,
+      "already_bundled": false
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/models/experimental.py",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/models",
+      "original_relative_path": "vendor/yolov7/models/experimental.py",
+      "destination": "reference/vendor/yolov7/models/experimental.py",
+      "sha256": "14fdd590a4d38c01511c46f2aae58fcdadb59f0f827318e53d51bc52e1586e5f",
+      "bytes": 10918,
+      "already_bundled": false
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/train.py",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7",
+      "original_relative_path": "vendor/yolov7/train.py",
+      "destination": "reference/vendor/yolov7/train.py",
+      "sha256": "5c0d583d3764e8cb81a171db1f7d146285ac65359f2ef511c582e8548257b7e4",
+      "bytes": 42395,
+      "already_bundled": false
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/utils/general.py",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/utils",
+      "original_relative_path": "vendor/yolov7/utils/general.py",
+      "destination": "reference/vendor/yolov7/utils/general.py",
+      "sha256": "42f8421d8e17f87664cb355ed65d23bd1ce24a6f60512902d3a62152ebaa1eee",
+      "bytes": 36990,
+      "already_bundled": false
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/utils/datasets.py",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/utils",
+      "original_relative_path": "vendor/yolov7/utils/datasets.py",
+      "destination": "reference/vendor/yolov7/utils/datasets.py",
+      "sha256": "3cb512907f2dc94b711158dd0f2ddc30c48f037723a40848e4de4978cbc3c1d6",
+      "bytes": 56225,
+      "already_bundled": false
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/utils/loss.py",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/utils",
+      "original_relative_path": "vendor/yolov7/utils/loss.py",
+      "destination": "reference/vendor/yolov7/utils/loss.py",
+      "sha256": "4466fd90d1d1df53092d3ddc5d1f9d828d6eefbdc418727f3e9a8a685f6365f0",
+      "bytes": 75030,
+      "already_bundled": true
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src/evaluate_aa001_test_v5.py",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src",
+      "original_relative_path": "src/evaluate_aa001_test_v5.py",
+      "destination": "reference/src/evaluate_aa001_test_v5.py",
+      "sha256": "fa0aa42cf4c5e551b336bb886a9511a1b5f40c957dbb455a9a5609833368fad6",
+      "bytes": 15246,
+      "already_bundled": false
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src/val_diagnostic_records.py",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src",
+      "original_relative_path": "src/val_diagnostic_records.py",
+      "destination": "reference/src/val_diagnostic_records.py",
+      "sha256": "d1f681f1b3badcebeec16460fd9281725b9c72934850c3d97ce31623c2571adb",
+      "bytes": 6777,
+      "already_bundled": true
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src/se_p3_runtime.py",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src",
+      "original_relative_path": "src/se_p3_runtime.py",
+      "destination": "reference/src/se_p3_runtime.py",
+      "sha256": "ebd8640cf2d59480426d21bd6e497a4b088cc4957d6c913f69f38538eb3a3f81",
+      "bytes": 2351,
+      "already_bundled": true
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/opt.yaml",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001",
+      "original_relative_path": "runs/experiments/AA001/opt.yaml",
+      "destination": "reference/runs/experiments/AA001/opt.yaml",
+      "sha256": "4b17cbf120bf8ee057598e8cbd56eaab3f44b61dcf13a725afe5983f4fb67d70",
+      "bytes": 1094,
+      "already_bundled": false
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/anchors.effective.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001",
+      "original_relative_path": "runs/experiments/AA001/anchors.effective.json",
+      "destination": "reference/runs/experiments/AA001/anchors.effective.json",
+      "sha256": "2785be5c680ff7e420f0c90772b46181f760248e4f15bdb2bd7968f842a6c12e",
+      "bytes": 381,
+      "already_bundled": false
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/console.log",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001",
+      "original_relative_path": "runs/experiments/AA001/console.log",
+      "destination": "reference/runs/experiments/AA001/console.log",
+      "sha256": "31246c3d9b6f321f7b2b9bb4f0483180d0b711d6d1b6e5a68b14d345651fbad4",
+      "bytes": 9430173,
+      "already_bundled": false
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/preflight.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001",
+      "original_relative_path": "runs/experiments/AA001/preflight.json",
+      "destination": "reference/runs/experiments/AA001/preflight.json",
+      "sha256": "48b34f7e6688701e53a5aa2cdc8f873943d2910a09362e67ded427df7ddbfa35",
+      "bytes": 457223,
+      "already_bundled": true
+    },
+    {
+      "original_path": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/configs/AA001_FINAL_TEST_V5.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/configs",
+      "original_relative_path": "configs/AA001_FINAL_TEST_V5.json",
+      "destination": "reference/configs/AA001_FINAL_TEST_V5.json",
+      "sha256": "49c2fbd1a5f065b65eed8d66ee72e81b7ff4ebb290d33cd6a2375a1de1ee658d",
+      "bytes": 7193,
+      "already_bundled": true
+    }
+  ],
+  "official_urls": [
+    "https://arxiv.org/abs/2207.02696",
+    "https://github.com/WongKinYiu/yolov7",
+    "https://raw.githubusercontent.com/WongKinYiu/yolov7/main/cfg/training/yolov7.yaml"
+  ],
+  "online_check_date": "2026-11-15",
+  "CVF_landing_fetch": "403，使用已封存且SHA核對的原論文作頁碼定位",
+  "model_instantiated": false,
+  "new_inference": false
+}

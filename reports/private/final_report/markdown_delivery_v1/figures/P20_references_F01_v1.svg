@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="684pt" height="394.872pt" viewBox="0 0 684 394.872" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-14T20:44:32.812144</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 394.872 
+L 684 394.872 
+L 684 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.984 164.13792 
+L 214.776 164.13792 
+L 214.776 76.81992 
+L 33.984 76.81992 
+z
+" clip-path="url(#p0fab4cb817)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 254.952 164.13792 
+L 435.744 164.13792 
+L 435.744 76.81992 
+L 254.952 76.81992 
+z
+" clip-path="url(#p0fab4cb817)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 475.92 164.13792 
+L 656.712 164.13792 
+L 656.712 76.81992 
+L 475.92 76.81992 
+z
+" clip-path="url(#p0fab4cb817)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 475.92 321.31032 
+L 656.712 321.31032 
+L 656.712 233.99232 
+L 475.92 233.99232 
+z
+" clip-path="url(#p0fab4cb817)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 254.952 321.31032 
+L 435.744 321.31032 
+L 435.744 233.99232 
+L 254.952 233.99232 
+z
+" clip-path="url(#p0fab4cb817)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 33.984 321.31032 
+L 214.776 321.31032 
+L 214.776 233.99232 
+L 33.984 233.99232 
+z
+" clip-path="url(#p0fab4cb817)" style="fill: #f4f7fa; stroke: #286090; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(99.027969 118.46392)">YOLOv7</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(60.314375 131.85392)">Wang等／CVPR2023</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(314.063703 118.46392)">Focal Loss</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(293.073781 131.85392)">Lin等／ICCV2017</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(559.595609 118.46392)">SE</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(512.877875 131.85392)">Hu等／CVPR2018</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(533.816 275.63632)">方法與公式</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(501.316 289.02632)">引用原作者、不稱原創</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(312.848 275.63632)">實驗與圖表</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(283.475109 289.02632)">引用本專案run／版本</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(91.88 275.63632)">資料與素材</text>
+    <text style="font-size: 13px; font-family: 'Heiti TC'" transform="translate(65.88 289.02632)">來源追溯／分享範圍</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Heiti TC'; text-anchor: start; fill: #444444" x="20.592" y="378.9402" transform="rotate(-0 20.592 378.9402)">流程／概念示意；不是額外實驗結果。完整解釋與限制見同頁內容及講稿。</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 20px; font-family: 'Heiti TC'; text-anchor: middle" x="342" y="24.4" transform="rotate(-0 342 24.4)">原論文與本專案證據分開引用</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0fab4cb817">
+   <rect x="7.2" y="38.4" width="669.6" height="349.272"/>
+  </clipPath>
+ </defs>
+</svg>

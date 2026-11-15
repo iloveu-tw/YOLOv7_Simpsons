@@ -1,0 +1,483 @@
+{
+  "status": "PASS",
+  "seed": 20261029,
+  "train_version": "v5",
+  "val_version": "v4",
+  "images": 120,
+  "truth_boxes": 246,
+  "empty_images": 12,
+  "models": {
+    "AA": {
+      "experiment": "AA001",
+      "EMA": 58,
+      "checkpoint_sha256": "32221a2909d79968830feae2a074f133c2b10ed335dad0e28c3b9051e5776d6b",
+      "metrics": {
+        "model_role": "ema",
+        "images": 120,
+        "classes": [
+          {
+            "class_id": 0,
+            "class_name": "homer_simpson",
+            "ground_truth_instances": 87,
+            "precision": 0.9035128724219589,
+            "recall": 0.8610755886549601,
+            "ap50": 0.9184600340234871,
+            "ap50_95": 0.7510187030077687
+          },
+          {
+            "class_id": 1,
+            "class_name": "marge_simpson",
+            "ground_truth_instances": 39,
+            "precision": 0.8804067698519548,
+            "recall": 0.7692307692307693,
+            "ap50": 0.8050694290760141,
+            "ap50_95": 0.6383084161453153
+          },
+          {
+            "class_id": 2,
+            "class_name": "bart_simpson",
+            "ground_truth_instances": 66,
+            "precision": 0.8683159083463683,
+            "recall": 0.6212121212121212,
+            "ap50": 0.6963883786154274,
+            "ap50_95": 0.6236370049378963
+          },
+          {
+            "class_id": 3,
+            "class_name": "lisa_simpson",
+            "ground_truth_instances": 34,
+            "precision": 0.817795931792791,
+            "recall": 0.8235294117647058,
+            "ap50": 0.8883394759183444,
+            "ap50_95": 0.7935492583145456
+          },
+          {
+            "class_id": 4,
+            "class_name": "maggie_simpson",
+            "ground_truth_instances": 20,
+            "precision": 0.8310703530895743,
+            "recall": 0.75,
+            "ap50": 0.779049970489644,
+            "ap50_95": 0.5702963065941201
+          }
+        ],
+        "overall": [
+          0.8602203671005293,
+          0.7650095781725114,
+          0.8174614576245833,
+          0.6753619377999291
+        ],
+        "candidate_conf": 0.001,
+        "nms_iou": 0.6,
+        "v5_metric": false,
+        "matrix_conf": 0.25,
+        "matrix_iou": 0.45,
+        "matrix_orientation": "rows_predicted_columns_true",
+        "matrix_counts": [
+          [
+            76,
+            0,
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            2,
+            0,
+            40,
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            0,
+            2,
+            27,
+            2,
+            4
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            12,
+            4
+          ],
+          [
+            9,
+            9,
+            23,
+            5,
+            5,
+            0
+          ]
+        ]
+      }
+    },
+    "AQ": {
+      "experiment": "AQ001",
+      "EMA": 47,
+      "checkpoint_sha256": "3d7bdafc9b4be3f04e7b5c88309d4828252f78b3af22afdb47b609eb20cd66c7",
+      "metrics": {
+        "model_role": "ema",
+        "images": 120,
+        "classes": [
+          {
+            "class_id": 0,
+            "class_name": "homer_simpson",
+            "ground_truth_instances": 87,
+            "precision": 0.9215380075172237,
+            "recall": 0.8505747126436781,
+            "ap50": 0.9338494047592895,
+            "ap50_95": 0.7622741720244122
+          },
+          {
+            "class_id": 1,
+            "class_name": "marge_simpson",
+            "ground_truth_instances": 39,
+            "precision": 0.8766705684926519,
+            "recall": 0.7292571815912849,
+            "ap50": 0.7931308630125969,
+            "ap50_95": 0.5986400013731019
+          },
+          {
+            "class_id": 2,
+            "class_name": "bart_simpson",
+            "ground_truth_instances": 66,
+            "precision": 0.8955523686794394,
+            "recall": 0.6515151515151515,
+            "ap50": 0.7184592750078926,
+            "ap50_95": 0.6500685747015944
+          },
+          {
+            "class_id": 3,
+            "class_name": "lisa_simpson",
+            "ground_truth_instances": 34,
+            "precision": 0.8459776361604664,
+            "recall": 0.8079551987379562,
+            "ap50": 0.9342219622697925,
+            "ap50_95": 0.7781319150106905
+          },
+          {
+            "class_id": 4,
+            "class_name": "maggie_simpson",
+            "ground_truth_instances": 20,
+            "precision": 0.6115288307028554,
+            "recall": 0.8,
+            "ap50": 0.7474485379773732,
+            "ap50_95": 0.5053511909883345
+          }
+        ],
+        "overall": [
+          0.8302534823105274,
+          0.7678604488976142,
+          0.825422008605389,
+          0.6588931708196266
+        ],
+        "candidate_conf": 0.001,
+        "nms_iou": 0.6,
+        "v5_metric": false,
+        "matrix_conf": 0.25,
+        "matrix_iou": 0.45,
+        "matrix_orientation": "rows_predicted_columns_true",
+        "matrix_counts": [
+          [
+            75,
+            0,
+            1,
+            0,
+            0,
+            9
+          ],
+          [
+            1,
+            29,
+            0,
+            0,
+            1,
+            8
+          ],
+          [
+            1,
+            0,
+            43,
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            1,
+            26,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            1,
+            7,
+            16,
+            7
+          ],
+          [
+            10,
+            10,
+            20,
+            1,
+            3,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "transitions": {
+    "Homer": {
+      "both_correct": 71,
+      "AQ_only_correct": 4,
+      "both_not_correct": 7,
+      "AA_only_correct": 5
+    },
+    "Marge": {
+      "both_not_correct": 8,
+      "both_correct": 28,
+      "AQ_only_correct": 1,
+      "AA_only_correct": 2
+    },
+    "Bart": {
+      "both_correct": 38,
+      "both_not_correct": 21,
+      "AQ_only_correct": 5,
+      "AA_only_correct": 2
+    },
+    "Lisa": {
+      "both_correct": 26,
+      "both_not_correct": 7,
+      "AA_only_correct": 1
+    },
+    "Maggie": {
+      "both_correct": 11,
+      "AQ_only_correct": 5,
+      "both_not_correct": 3,
+      "AA_only_correct": 1
+    }
+  },
+  "Bart_candidate_hints": {
+    "AA": {
+      "same_class_overlap_candidate_below_matrix_conf": 8,
+      "no_same_class_overlap_candidate_at_ap_conf": 15
+    },
+    "AQ": {
+      "no_same_class_overlap_candidate_at_ap_conf": 13,
+      "same_class_overlap_candidate_below_matrix_conf": 7
+    }
+  },
+  "Bart_changed_truths": [
+    {
+      "cvat_frame_id": 106,
+      "sample_id": "173",
+      "label_row": 1,
+      "role": "Bart",
+      "comparison": "AQ_only_correct",
+      "AA_status": "wrong_class",
+      "AA_predicted_role": "Lisa",
+      "AA_matched_confidence": 0.5763249397277832,
+      "AA_matched_iou": 0.8935121297836304,
+      "AA_candidate_hint": null,
+      "AQ_status": "correct",
+      "AQ_predicted_role": "Bart",
+      "AQ_matched_confidence": 0.3822214603424072,
+      "AQ_matched_iou": 0.9333663582801819,
+      "AQ_candidate_hint": null
+    },
+    {
+      "cvat_frame_id": 48,
+      "sample_id": "1963",
+      "label_row": 1,
+      "role": "Bart",
+      "comparison": "AQ_only_correct",
+      "AA_status": "wrong_class",
+      "AA_predicted_role": "Maggie",
+      "AA_matched_confidence": 0.47689706087112427,
+      "AA_matched_iou": 0.6363063454627991,
+      "AA_candidate_hint": null,
+      "AQ_status": "correct",
+      "AQ_predicted_role": "Bart",
+      "AQ_matched_confidence": 0.921105146408081,
+      "AQ_matched_iou": 0.8098616600036621,
+      "AQ_candidate_hint": null
+    },
+    {
+      "cvat_frame_id": 48,
+      "sample_id": "1963",
+      "label_row": 2,
+      "role": "Bart",
+      "comparison": "AA_only_correct",
+      "AA_status": "correct",
+      "AA_predicted_role": "Bart",
+      "AA_matched_confidence": 0.7315325736999512,
+      "AA_matched_iou": 0.9334560036659241,
+      "AA_candidate_hint": null,
+      "AQ_status": "unmatched",
+      "AQ_predicted_role": "unmatched",
+      "AQ_matched_confidence": null,
+      "AQ_matched_iou": null,
+      "AQ_candidate_hint": "same_class_overlap_candidate_below_matrix_conf"
+    },
+    {
+      "cvat_frame_id": 105,
+      "sample_id": "801",
+      "label_row": 4,
+      "role": "Bart",
+      "comparison": "AA_only_correct",
+      "AA_status": "correct",
+      "AA_predicted_role": "Bart",
+      "AA_matched_confidence": 0.3381801247596741,
+      "AA_matched_iou": 0.9074134230613708,
+      "AA_candidate_hint": null,
+      "AQ_status": "unmatched",
+      "AQ_predicted_role": "unmatched",
+      "AQ_matched_confidence": null,
+      "AQ_matched_iou": null,
+      "AQ_candidate_hint": "same_class_overlap_candidate_below_matrix_conf"
+    },
+    {
+      "cvat_frame_id": 105,
+      "sample_id": "801",
+      "label_row": 5,
+      "role": "Bart",
+      "comparison": "AQ_only_correct",
+      "AA_status": "unmatched",
+      "AA_predicted_role": "unmatched",
+      "AA_matched_confidence": null,
+      "AA_matched_iou": null,
+      "AA_candidate_hint": "same_class_overlap_candidate_below_matrix_conf",
+      "AQ_status": "correct",
+      "AQ_predicted_role": "Bart",
+      "AQ_matched_confidence": 0.3760611116886139,
+      "AQ_matched_iou": 0.9536846280097961,
+      "AQ_candidate_hint": null
+    },
+    {
+      "cvat_frame_id": 30,
+      "sample_id": "180",
+      "label_row": 18,
+      "role": "Bart",
+      "comparison": "AQ_only_correct",
+      "AA_status": "unmatched",
+      "AA_predicted_role": "unmatched",
+      "AA_matched_confidence": null,
+      "AA_matched_iou": null,
+      "AA_candidate_hint": "same_class_overlap_candidate_below_matrix_conf",
+      "AQ_status": "correct",
+      "AQ_predicted_role": "Bart",
+      "AQ_matched_confidence": 0.4192362427711487,
+      "AQ_matched_iou": 0.9238669872283936,
+      "AQ_candidate_hint": null
+    },
+    {
+      "cvat_frame_id": 30,
+      "sample_id": "180",
+      "label_row": 20,
+      "role": "Bart",
+      "comparison": "AQ_only_correct",
+      "AA_status": "unmatched",
+      "AA_predicted_role": "unmatched",
+      "AA_matched_confidence": null,
+      "AA_matched_iou": null,
+      "AA_candidate_hint": "same_class_overlap_candidate_below_matrix_conf",
+      "AQ_status": "correct",
+      "AQ_predicted_role": "Bart",
+      "AQ_matched_confidence": 0.547757625579834,
+      "AQ_matched_iou": 0.9379270672798157,
+      "AQ_candidate_hint": null
+    }
+  ],
+  "Bart_changed_frames": [
+    {
+      "cvat_frame_id": 30,
+      "sample_id": "180",
+      "AA_only_correct": 0,
+      "AQ_only_correct": 2,
+      "label_rows": [
+        18,
+        20
+      ],
+      "net_AQ_correct_gain": 2
+    },
+    {
+      "cvat_frame_id": 48,
+      "sample_id": "1963",
+      "AA_only_correct": 1,
+      "AQ_only_correct": 1,
+      "label_rows": [
+        1,
+        2
+      ],
+      "net_AQ_correct_gain": 0
+    },
+    {
+      "cvat_frame_id": 105,
+      "sample_id": "801",
+      "AA_only_correct": 1,
+      "AQ_only_correct": 1,
+      "label_rows": [
+        4,
+        5
+      ],
+      "net_AQ_correct_gain": 0
+    },
+    {
+      "cvat_frame_id": 106,
+      "sample_id": "173",
+      "AA_only_correct": 0,
+      "AQ_only_correct": 1,
+      "label_rows": [
+        1
+      ],
+      "net_AQ_correct_gain": 1
+    }
+  ],
+  "Bart_both_not_correct": 21,
+  "AA_three_seed_stable_Bart_error_boxes": 21,
+  "overlap_with_AA_three_seed_stable_errors": 20,
+  "AQ_original_metrics_reproduced_exactly": true,
+  "staged_file_SHA_verified": 240,
+  "runtime_files_verified": 34,
+  "source_sha256": {
+    "runs/diagnostics/AA001_val_v4_reeval_2026-11-12_v1/AA001/report.json": "df1ed3f26313c3e0a9c01bbb0793073a257e82be636fe535e801fe6b0769243e",
+    "runs/diagnostics/AA001_val_v4_reeval_2026-11-12_v1/AA001/validation_metrics.json": "8e35a3cdb9106a2dd498da64345d0e238d6596583a37990ef0ada06c48ea8da3",
+    "runs/diagnostics/AA001_val_v4_reeval_2026-11-12_v1/AA001/per_image.jsonl": "b34c61608017f8e47c1913a0f6c3399887fe50a86d1a34362423d42998c47479",
+    "runs/experiments/AA001/weights/best.pt": "32221a2909d79968830feae2a074f133c2b10ed335dad0e28c3b9051e5776d6b",
+    "runs/diagnostics/AQ001_val_v4_diagnostic_2026-11-14_v1/AQ001/report.json": "d911f7cf6d27e3408b734b0c5bd3845815d1709b4b75b71ed6795624a9e936eb",
+    "runs/diagnostics/AQ001_val_v4_diagnostic_2026-11-14_v1/AQ001/validation_metrics.json": "11a916edebab7243b964942c8d24546c169017081d0d76cda883c211be3de97c",
+    "runs/diagnostics/AQ001_val_v4_diagnostic_2026-11-14_v1/AQ001/per_image.jsonl": "e8ed154fba61b7b9615f5219f7c61e6a3cc17f2b6604d99b1a220b14951a4354",
+    "runs/experiments/AQ001/weights/best.pt": "3d7bdafc9b4be3f04e7b5c88309d4828252f78b3af22afdb47b609eb20cd66c7",
+    "runs/diagnostics/AQ001_val_v4_diagnostic_2026-11-14_v1/report.json": "426b19a0f607b939d1876c2d936a32e59c8066afe4c246656f236e449035a998",
+    "runs/diagnostics/AQ001_val_v4_diagnostic_2026-11-14_v1/console.log": "d0aa35e6d6c946b9702611cc239eb8586d90205ff27826665c15830332c9e46b",
+    "runs/diagnostics/AQ001_val_v4_diagnostic_2026-11-14_v1/preflight.json": "24fbb90effb7330fb35a82898db6909fd36fcd65264427a42def4b319d2ebbd2",
+    "configs/AQ001_VAL_V4_DIAGNOSTIC.json": "ff56ca9cf27427a26d6681faf9311c2e1f9ad8b68bc064be4bb1ba1472ac948c",
+    "reports/private/S4_2026-11-14_AQ001_val_v4_diagnostic_preparation_v1/AA_reference_runtime_audit.json": "63b60285f8176c90c11803180c5f9c70952696595c409d97fc305a1a0dd04a78"
+  },
+  "seconds": 22.122680334025063,
+  "wall_seconds": 22.12204,
+  "optimizer_updates": 0,
+  "new_model_or_GPU_executed": false,
+  "new_visual_review": false,
+  "preferred_candidate": "AA001",
+  "final_model_selected": false,
+  "decision": "以整體mAP50:95、Precision與誤報取捨，AA001 EMA58為優先候選；AQ Bart淨多3框但增加誤報／錯類，保留備選，模型／權重／門檻仍待確認。"
+}

@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "client_date": "2026-11-13",
+  "papers": [
+    {
+      "key": "YOLOv7",
+      "file": "YOLOv7_CVPR2023.pdf",
+      "status": "PASS",
+      "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Wang_YOLOv7_Trainable_Bag-of-Freebies_Sets_New_State-of-the-Art_for_Real-Time_Object_Detectors_CVPR_2023_paper.pdf",
+      "final_url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Wang_YOLOv7_Trainable_Bag-of-Freebies_Sets_New_State-of-the-Art_for_Real-Time_Object_Detectors_CVPR_2023_paper.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1384213,
+      "sha256": "ba3fd0635a412b726b2bdab6ec9c88254f9d40248eb4f6a4a8d1f46420ffa46d",
+      "attempts": [],
+      "title": "YOLOv7: Trainable bag-of-freebies sets new state-of-the-art for real-time object detectors",
+      "authors": [
+        "Chien-Yao Wang",
+        "Alexey Bochkovskiy",
+        "Hong-Yuan Mark Liao"
+      ],
+      "year": 2023,
+      "venue": "CVPR",
+      "landing_page": "https://openaccess.thecvf.com/content/CVPR2023/html/Wang_YOLOv7_Trainable_Bag-of-Freebies_Sets_New_State-of-the-Art_for_Real-Time_Object_Detectors_CVPR_2023_paper.html",
+      "reading_sections": [
+        "3.1 E-ELAN",
+        "3.2 model scaling",
+        "4.1 planned re-parameterization",
+        "4.2 lead/auxiliary assignment",
+        "4.3 EMA",
+        "5.1 experimental setup"
+      ],
+      "local_path": "reports/private/literature/2026-11-13_v1/YOLOv7_CVPR2023.pdf",
+      "pages": 12,
+      "version": "CVF Open Access conference accepted version",
+      "retrieval_client_date": "2026-11-13",
+      "title_authors_checked": true,
+      "all_pages_parse": true,
+      "first_and_method_page_visual_review": true,
+      "pdf_changed_after_download": false
+    },
+    {
+      "key": "Focal_Loss",
+      "file": "Focal_Loss_ICCV2017.pdf",
+      "status": "PASS",
+      "url": "https://openaccess.thecvf.com/content_ICCV_2017/papers/Lin_Focal_Loss_for_ICCV_2017_paper.pdf",
+      "final_url": "https://openaccess.thecvf.com/content_ICCV_2017/papers/Lin_Focal_Loss_for_ICCV_2017_paper.pdf",
+      "content_type": "application/pdf",
+      "bytes": 2191884,
+      "sha256": "957060a5139b26ff4a41af8af84ad6be57495f11e349b805f48a1ecbdfc8cc6f",
+      "attempts": [],
+      "title": "Focal Loss for Dense Object Detection",
+      "authors": [
+        "Tsung-Yi Lin",
+        "Priya Goyal",
+        "Ross Girshick",
+        "Kaiming He",
+        "Piotr Dollár"
+      ],
+      "year": 2017,
+      "venue": "ICCV",
+      "landing_page": "https://openaccess.thecvf.com/content_iccv_2017/html/Lin_Focal_Loss_for_ICCV_2017_paper.html",
+      "reading_sections": [
+        "3.1 balanced cross entropy",
+        "3.2 focal loss definition, equations 4 and 5",
+        "3.3 initialization",
+        "4 RetinaNet",
+        "5 experiments"
+      ],
+      "local_path": "reports/private/literature/2026-11-13_v1/Focal_Loss_ICCV2017.pdf",
+      "pages": 9,
+      "version": "CVF Open Access conference accepted version",
+      "retrieval_client_date": "2026-11-13",
+      "title_authors_checked": true,
+      "all_pages_parse": true,
+      "first_and_method_page_visual_review": true,
+      "pdf_changed_after_download": false
+    },
+    {
+      "key": "SE",
+      "file": "SE_CVPR2018.pdf",
+      "status": "PASS",
+      "url": "https://openaccess.thecvf.com/content_cvpr_2018/papers/Hu_Squeeze-and-Excitation_Networks_CVPR_2018_paper.pdf",
+      "final_url": "https://openaccess.thecvf.com/content_cvpr_2018/papers/Hu_Squeeze-and-Excitation_Networks_CVPR_2018_paper.pdf",
+      "content_type": "application/pdf",
+      "bytes": 2329943,
+      "sha256": "2acc7faca912aa54cb4759f933c40df02efcf77f2b3cfe2f4162e38d170f277e",
+      "attempts": [],
+      "title": "Squeeze-and-Excitation Networks",
+      "authors": [
+        "Jie Hu",
+        "Li Shen",
+        "Gang Sun"
+      ],
+      "year": 2018,
+      "venue": "CVPR",
+      "landing_page": "https://openaccess.thecvf.com/content_cvpr_2018/html/Hu_Squeeze-and-Excitation_Networks_CVPR_2018_paper.html",
+      "reading_sections": [
+        "3.1 squeeze, equation 2",
+        "3.2 excitation, equations 3 and 4",
+        "6.3 COCO detection, Table 6",
+        "6.4 reduction ratio, Table 7"
+      ],
+      "local_path": "reports/private/literature/2026-11-13_v1/SE_CVPR2018.pdf",
+      "pages": 10,
+      "version": "CVF Open Access conference accepted version",
+      "retrieval_client_date": "2026-11-13",
+      "title_authors_checked": true,
+      "all_pages_parse": true,
+      "first_and_method_page_visual_review": true,
+      "pdf_changed_after_download": false
+    }
+  ],
+  "existing_local_YOLOv7": {
+    "path": "vendor/yolov7/paper/yolov7.pdf",
+    "pages": 17,
+    "sha256": "31dd77e3327fc15235ec4e116608715003161f8baef983d7591542214383d91e",
+    "action": "原檔保持；另存不同內容的CVF會議版，不覆寫或混用版本"
+  },
+  "project_evidence_sha256": {
+    "vendor/yolov7/utils/loss.py": "4466fd90d1d1df53092d3ddc5d1f9d828d6eefbdc418727f3e9a8a685f6365f0",
+    "src/se_p3_runtime.py": "ebd8640cf2d59480426d21bd6e497a4b088cc4957d6c913f69f38538eb3a3f81",
+    "configs/se_p3_architecture.yaml": "cadfc0ad51b21c364871de3cfb3613fdf3dc252392ae5ea7744e4d2f74efd419",
+    "reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md": "bcfe5e89ea2e3ea5b4a062f9b5aac16ca5ac8c79d61170ed8b5be37ca94af512",
+    "reports/private/S4_2026-11-13_AQAR_review_v1/REPORT.md": "6ba5327c17bd832117df10161d5d9a2e970c14fbcd74d51d44e2d5aded1abb6a"
+  },
+  "download_authorization": "使用者本輪明確授權現在下載；不據此推定正式訓練已開始",
+  "git_policy": "本機reports/private，未加入Git或上傳"
+}

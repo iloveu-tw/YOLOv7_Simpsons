@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-15",
+  "source_version": "CVF CVPR2023；主文與補充分開",
+  "sources": [
+    {
+      "file": "sources/YOLOv7_CVPR2023.pdf",
+      "sha256": "ba3fd0635a412b726b2bdab6ec9c88254f9d40248eb4f6a4a8d1f46420ffa46d",
+      "bytes": 1384213,
+      "pages": 12,
+      "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Wang_YOLOv7_Trainable_Bag-of-Freebies_Sets_New_State-of-the-Art_for_Real-Time_Object_Detectors_CVPR_2023_paper.pdf",
+      "retrieval": "既有本機PDF位元相同副本",
+      "printed_pages": "7464–7475"
+    },
+    {
+      "file": "sources/YOLOv7_CVPR2023_supplemental.pdf",
+      "sha256": "e76957f48a291e38c13d486bc7a0638409f1ade2e72d2dfca4f056ceeffe1317",
+      "bytes": 4709868,
+      "pages": 5,
+      "url": "https://openaccess.thecvf.com/content/CVPR2023/supplemental/Wang_YOLOv7_Trainable_Bag-of-Freebies_CVPR_2023_supplemental.pdf",
+      "retrieval": "先查無本機副本，再取得CVF官方補充資料",
+      "printed_pages": null
+    }
+  ],
+  "original_main_relative_from_this_file": "../../../literature/2026-11-13_v1/YOLOv7_CVPR2023.pdf",
+  "official_yolov7_commit": "a207844b1ce82d204ab36d87d496728d3d2348e7",
+  "official_coco_commit": "8c9bcc3cf640524c4c20a9c40e89cb6a2f2fa0e9",
+  "limitations": [
+    "固定官方commit為靜態解說，不宣稱論文實驗時快照",
+    "未實測模型、訓練、速度或口說時間"
+  ],
+  "artifacts": [
+    {
+      "file": "figures/derived_speed_ap.png",
+      "sha256": "caa7bd1b80b716584588db2d4f7e003879e54b192da351ef33c1289963b17216"
+    },
+    {
+      "file": "figures/main_fig01.png",
+      "sha256": "f4a42f1ad2b900f1ec807b1785f43464abbeeac15f59926c6813d65b8e52647b"
+    },
+    {
+      "file": "figures/main_fig02.png",
+      "sha256": "cab64389081a3646ab14eda7a1a49d109eebd361af1e7aff132f1f5eee0fe6d4"
+    },
+    {
+      "file": "figures/main_fig03.png",
+      "sha256": "af629883b2e89c98e13cef13b176748776246239ca38c18bb42698ca2ed7be14"
+    },
+    {
+      "file": "figures/main_fig04.png",
+      "sha256": "56b7a67397131d7094451b64d6d4173df3d6d878141256b0c2374c8b37e38d80"
+    },
+    {
+      "file": "figures/main_fig05.png",
+      "sha256": "956d872cb573b93912cce007d797ff631e77390bd37e30bb97922443e972bf23"
+    },
+    {
+      "file": "figures/main_fig06.png",
+      "sha256": "dd4f076a6a5bf55f3138c62b3cf6450a89f662a2e4c6b28b49229242503c85a4"
+    },
+    {
+      "file": "figures/main_fig07.png",
+      "sha256": "cdd59a5ec010d5982142cff67ae2f714f231dac6c1d331c090a585fb7c333f57"
+    },
+    {
+      "file": "figures/main_table01.png",
+      "sha256": "64d422c7fe4fa4e7a6af75e49938cd96bd790035469a3609608433311d21f11a"
+    },
+    {
+      "file": "figures/main_table02.png",
+      "sha256": "ed0e5eef6e53eaf47a051e590d9bf34dc468c31e39bd7812eecfeccf889b8448"
+    },
+    {
+      "file": "figures/main_table03.png",
+      "sha256": "054dc7a8c92de49495b98cc8564f5263db0a61c960b28584e7f17c0074cb6793"
+    },
+    {
+      "file": "figures/main_table04.png",
+      "sha256": "991b801d27cd62230445a8bbddf389be9679d1540b252aa63463d4835afc6571"
+    },
+    {
+      "file": "figures/main_table05.png",
+      "sha256": "82145579c03c4031e746961794d1587f293e370e31af6a923652dbb01f3c2135"
+    },
+    {
+      "file": "figures/main_table06.png",
+      "sha256": "46ad5badacb479581bc5ff769d35e2bf0da706c91fed37a74ada49696d815a43"
+    },
+    {
+      "file": "figures/main_table07.png",
+      "sha256": "7267e1c02b15e91a096cef24320382b071cd04e1fb2736015486c1838402ba8a"
+    },
+    {
+      "file": "figures/main_table08.png",
+      "sha256": "9363416494ade10c8ec730ab8d067b3ab70d7bc30b504ff5e4f4d1511006fcb4"
+    },
+    {
+      "file": "figures/supp_figA01.png",
+      "sha256": "8f32c58c5d5f5edfd202dce971553976b87d5db9b617c231309c349a0fa215de"
+    },
+    {
+      "file": "figures/supp_figA02.png",
+      "sha256": "2733a8881d0bc185d6b4e54d5c441cda22e775915f788f5a7545a2fcfefb62ec"
+    },
+    {
+      "file": "figures/supp_figA03.png",
+      "sha256": "c3c9b75df6228b8c94c3903bb7bf98a01ad7ba1fb915033afce61d9d9e10780c"
+    },
+    {
+      "file": "figures/supp_figA04.png",
+      "sha256": "18b2670d721980628b1108f4857934bdaaf28e2a952a903ee4fb7ea8e4696eec"
+    },
+    {
+      "file": "figures/supp_figA05.png",
+      "sha256": "d9313e405119377f5c744e9e6fcee7af967af5578708ae5e8f486efee0cb7509"
+    },
+    {
+      "file": "figures/supp_figA06.png",
+      "sha256": "696dff1ef6180ca0d7cbe3288665f6d06454014f84ca7d7a1c3f9d8111469a52"
+    },
+    {
+      "file": "figures/supp_tableA01.png",
+      "sha256": "354d5ddf85b3ff11ceb6c5dcaac10b00a850d3db74282a8766a453083522bb5b"
+    },
+    {
+      "file": "figures/supp_tableA02.png",
+      "sha256": "501413add4d418ba540799248bf57aaa6d4770cf756f8050db2abf45abcbcd64"
+    }
+  ]
+}

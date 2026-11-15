@@ -1,0 +1,393 @@
+[
+  {
+    "file": "figures/main_fig01.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 1,
+    "printed_page": 7464,
+    "bbox_pdf_points": [
+      305,
+      210,
+      565,
+      416
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      650,
+      515
+    ]
+  },
+  {
+    "file": "figures/main_fig02.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 3,
+    "printed_page": 7466,
+    "bbox_pdf_points": [
+      45,
+      70,
+      565,
+      260
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      1300,
+      475
+    ]
+  },
+  {
+    "file": "figures/main_fig03.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 4,
+    "printed_page": 7467,
+    "bbox_pdf_points": [
+      45,
+      70,
+      565,
+      172
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      1300,
+      255
+    ]
+  },
+  {
+    "file": "figures/main_fig04.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 4,
+    "printed_page": 7467,
+    "bbox_pdf_points": [
+      305,
+      235,
+      565,
+      416
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      650,
+      452
+    ]
+  },
+  {
+    "file": "figures/main_fig05.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 5,
+    "printed_page": 7468,
+    "bbox_pdf_points": [
+      45,
+      70,
+      565,
+      173
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      1300,
+      257
+    ]
+  },
+  {
+    "file": "figures/main_fig06.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 8,
+    "printed_page": 7471,
+    "bbox_pdf_points": [
+      45,
+      70,
+      302,
+      172
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      642,
+      255
+    ]
+  },
+  {
+    "file": "figures/main_fig07.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 8,
+    "printed_page": 7471,
+    "bbox_pdf_points": [
+      45,
+      365,
+      302,
+      455
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      642,
+      225
+    ]
+  },
+  {
+    "file": "figures/main_table01.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 6,
+    "printed_page": 7469,
+    "bbox_pdf_points": [
+      45,
+      70,
+      565,
+      344
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      1300,
+      685
+    ]
+  },
+  {
+    "file": "figures/main_table02.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 7,
+    "printed_page": 7470,
+    "bbox_pdf_points": [
+      45,
+      70,
+      565,
+      470
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      1300,
+      1000
+    ]
+  },
+  {
+    "file": "figures/main_table03.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 7,
+    "printed_page": 7470,
+    "bbox_pdf_points": [
+      305,
+      473,
+      565,
+      566
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      650,
+      232
+    ]
+  },
+  {
+    "file": "figures/main_table04.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 8,
+    "printed_page": 7471,
+    "bbox_pdf_points": [
+      45,
+      203,
+      302,
+      299
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      642,
+      240
+    ]
+  },
+  {
+    "file": "figures/main_table05.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 8,
+    "printed_page": 7471,
+    "bbox_pdf_points": [
+      45,
+      498,
+      302,
+      602
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      642,
+      260
+    ]
+  },
+  {
+    "file": "figures/main_table06.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 8,
+    "printed_page": 7471,
+    "bbox_pdf_points": [
+      305,
+      70,
+      565,
+      158
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      650,
+      220
+    ]
+  },
+  {
+    "file": "figures/main_table07.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 8,
+    "printed_page": 7471,
+    "bbox_pdf_points": [
+      305,
+      230,
+      565,
+      307
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      650,
+      192
+    ]
+  },
+  {
+    "file": "figures/main_table08.png",
+    "source": "sources/YOLOv7_CVPR2023.pdf",
+    "pdf_page": 8,
+    "printed_page": 7471,
+    "bbox_pdf_points": [
+      305,
+      422,
+      565,
+      498
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      650,
+      190
+    ]
+  },
+  {
+    "file": "figures/supp_figA01.png",
+    "source": "sources/YOLOv7_CVPR2023_supplemental.pdf",
+    "pdf_page": 1,
+    "printed_page": null,
+    "bbox_pdf_points": [
+      45,
+      160,
+      302,
+      405
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      642,
+      612
+    ]
+  },
+  {
+    "file": "figures/supp_figA02.png",
+    "source": "sources/YOLOv7_CVPR2023_supplemental.pdf",
+    "pdf_page": 1,
+    "printed_page": null,
+    "bbox_pdf_points": [
+      45,
+      440,
+      302,
+      641
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      642,
+      502
+    ]
+  },
+  {
+    "file": "figures/supp_figA03.png",
+    "source": "sources/YOLOv7_CVPR2023_supplemental.pdf",
+    "pdf_page": 1,
+    "printed_page": null,
+    "bbox_pdf_points": [
+      305,
+      70,
+      565,
+      192
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      650,
+      305
+    ]
+  },
+  {
+    "file": "figures/supp_figA04.png",
+    "source": "sources/YOLOv7_CVPR2023_supplemental.pdf",
+    "pdf_page": 1,
+    "printed_page": null,
+    "bbox_pdf_points": [
+      305,
+      285,
+      565,
+      409
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      650,
+      310
+    ]
+  },
+  {
+    "file": "figures/supp_figA05.png",
+    "source": "sources/YOLOv7_CVPR2023_supplemental.pdf",
+    "pdf_page": 1,
+    "printed_page": null,
+    "bbox_pdf_points": [
+      305,
+      556,
+      565,
+      683
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      650,
+      317
+    ]
+  },
+  {
+    "file": "figures/supp_figA06.png",
+    "source": "sources/YOLOv7_CVPR2023_supplemental.pdf",
+    "pdf_page": 2,
+    "printed_page": null,
+    "bbox_pdf_points": [
+      45,
+      405,
+      302,
+      488
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      642,
+      207
+    ]
+  },
+  {
+    "file": "figures/supp_tableA01.png",
+    "source": "sources/YOLOv7_CVPR2023_supplemental.pdf",
+    "pdf_page": 2,
+    "printed_page": null,
+    "bbox_pdf_points": [
+      305,
+      145,
+      565,
+      283
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      650,
+      345
+    ]
+  },
+  {
+    "file": "figures/supp_tableA02.png",
+    "source": "sources/YOLOv7_CVPR2023_supplemental.pdf",
+    "pdf_page": 2,
+    "printed_page": null,
+    "bbox_pdf_points": [
+      305,
+      292,
+      565,
+      365
+    ],
+    "operation": "原圖表裁切；未更改內容",
+    "pixels": [
+      650,
+      182
+    ]
+  }
+]

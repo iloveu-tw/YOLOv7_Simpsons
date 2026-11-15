@@ -1,0 +1,677 @@
+{
+  "status": "CONTENT_DRAFT_COMPLETE_PENDING_USER_REVIEW",
+  "version": "v1",
+  "date": "2026-11-14",
+  "audience": [
+    "廖宏源教授",
+    "張翃碩助教",
+    "碩一同學"
+  ],
+  "main_seconds": 1620,
+  "QA_buffer_seconds": 180,
+  "total_seconds": 1800,
+  "slide_count": 20,
+  "PPT_generated": false,
+  "pages": [
+    {
+      "page": 1,
+      "slug": "cover",
+      "title": "YOLOv7辛普森家庭五角色偵測",
+      "seconds": 30,
+      "start": "00:00",
+      "end": "00:30",
+      "content": "pages/P01_cover_content_v1.md",
+      "figures_spec": "figures/P01_cover_figures_v1.md",
+      "speech": "speeches/P01_cover_speech_v1.md",
+      "figures": [
+        "figures/P01_cover_F01_v1.mmd",
+        "figures/P01_cover_F01_v1.png",
+        "figures/P01_cover_F01_v1.svg"
+      ],
+      "sources": [
+        "outline",
+        "test",
+        "SE"
+      ]
+    },
+    {
+      "page": 2,
+      "slug": "task_goals",
+      "title": "任務目標與辨識挑戰",
+      "seconds": 60,
+      "start": "00:30",
+      "end": "01:30",
+      "content": "pages/P02_task_goals_content_v1.md",
+      "figures_spec": "figures/P02_task_goals_figures_v1.md",
+      "speech": "speeches/P02_task_goals_speech_v1.md",
+      "figures": [
+        "figures/P02_task_goals_F01_v1.jpg"
+      ],
+      "sources": [
+        "outline",
+        "visual",
+        "AA_preflight",
+        "characters_image"
+      ]
+    },
+    {
+      "page": 3,
+      "slug": "dataset_split",
+      "title": "資料來源、切分與標註版本",
+      "seconds": 90,
+      "start": "01:30",
+      "end": "03:00",
+      "content": "pages/P03_dataset_split_content_v1.md",
+      "figures_spec": "figures/P03_dataset_split_figures_v1.md",
+      "speech": "speeches/P03_dataset_split_speech_v1.md",
+      "figures": [
+        "figures/P03_dataset_split_F01_data_v1.csv",
+        "figures/P03_dataset_split_F01_v1.png",
+        "figures/P03_dataset_split_F01_v1.svg"
+      ],
+      "sources": [
+        "identity",
+        "test_manifest",
+        "AA_preflight"
+      ]
+    },
+    {
+      "page": 4,
+      "slug": "annotation_review",
+      "title": "人工標註、覆核與修正",
+      "seconds": 90,
+      "start": "03:00",
+      "end": "04:30",
+      "content": "pages/P04_annotation_review_content_v1.md",
+      "figures_spec": "figures/P04_annotation_review_figures_v1.md",
+      "speech": "speeches/P04_annotation_review_speech_v1.md",
+      "figures": [
+        "figures/P04_annotation_review_F01_v1.mmd",
+        "figures/P04_annotation_review_F01_v1.png",
+        "figures/P04_annotation_review_F01_v1.svg"
+      ],
+      "sources": [
+        "annotation_rules",
+        "test_manifest",
+        "visual"
+      ]
+    },
+    {
+      "page": 5,
+      "slug": "evaluation_protocol",
+      "title": "實驗協定與評估標準",
+      "seconds": 90,
+      "start": "04:30",
+      "end": "06:00",
+      "content": "pages/P05_evaluation_protocol_content_v1.md",
+      "figures_spec": "figures/P05_evaluation_protocol_figures_v1.md",
+      "speech": "speeches/P05_evaluation_protocol_speech_v1.md",
+      "figures": [
+        "figures/P05_evaluation_protocol_F01_v1.mmd",
+        "figures/P05_evaluation_protocol_F01_v1.png",
+        "figures/P05_evaluation_protocol_F01_v1.svg"
+      ],
+      "sources": [
+        "test_config",
+        "AA_preflight",
+        "test"
+      ]
+    },
+    {
+      "page": 6,
+      "slug": "yolov7_platform",
+      "title": "YOLOv7與本機執行設定",
+      "seconds": 60,
+      "start": "06:00",
+      "end": "07:00",
+      "content": "pages/P06_yolov7_platform_content_v1.md",
+      "figures_spec": "figures/P06_yolov7_platform_figures_v1.md",
+      "speech": "speeches/P06_yolov7_platform_speech_v1.md",
+      "figures": [
+        "figures/P06_yolov7_platform_F01_v1.mmd",
+        "figures/P06_yolov7_platform_F01_v1.png",
+        "figures/P06_yolov7_platform_F01_v1.svg"
+      ],
+      "sources": [
+        "literature",
+        "AA_preflight",
+        "test_config"
+      ]
+    },
+    {
+      "page": 7,
+      "slug": "tuning_overview",
+      "title": "超參數研究總覽與比較方式",
+      "seconds": 90,
+      "start": "07:00",
+      "end": "08:30",
+      "content": "pages/P07_tuning_overview_content_v1.md",
+      "figures_spec": "figures/P07_tuning_overview_figures_v1.md",
+      "speech": "speeches/P07_tuning_overview_speech_v1.md",
+      "figures": [
+        "figures/P07_tuning_overview_F01_v1.mmd",
+        "figures/P07_tuning_overview_F01_v1.png",
+        "figures/P07_tuning_overview_F01_v1.svg"
+      ],
+      "sources": [
+        "registry",
+        "hyperparameter_guide",
+        "AA_repeats"
+      ]
+    },
+    {
+      "page": 8,
+      "slug": "cls_decision",
+      "title": "cls三seed：為何採用0.375",
+      "seconds": 120,
+      "start": "08:30",
+      "end": "10:30",
+      "content": "pages/P08_cls_decision_content_v1.md",
+      "figures_spec": "figures/P08_cls_decision_figures_v1.md",
+      "speech": "speeches/P08_cls_decision_speech_v1.md",
+      "figures": [
+        "figures/P08_cls_decision_F01_data_v1.csv",
+        "figures/P08_cls_decision_F01_v1.png",
+        "figures/P08_cls_decision_F01_v1.svg"
+      ],
+      "sources": [
+        "AA_repeats",
+        "AA_hyp",
+        "AA_effective"
+      ]
+    },
+    {
+      "page": 9,
+      "slug": "focal_loss",
+      "title": "Focal Loss：動機、實作與初篩結果",
+      "seconds": 120,
+      "start": "10:30",
+      "end": "12:30",
+      "content": "pages/P09_focal_loss_content_v1.md",
+      "figures_spec": "figures/P09_focal_loss_figures_v1.md",
+      "speech": "speeches/P09_focal_loss_speech_v1.md",
+      "figures": [
+        "figures/P09_focal_loss_F01_data_v1.csv",
+        "figures/P09_focal_loss_F01_v1.png",
+        "figures/P09_focal_loss_F01_v1.svg"
+      ],
+      "sources": [
+        "focal",
+        "literature",
+        "loss_code"
+      ]
+    },
+    {
+      "page": 10,
+      "slug": "se_principle",
+      "title": "SE注意力：調整特徵通道的相對影響",
+      "seconds": 90,
+      "start": "12:30",
+      "end": "14:00",
+      "content": "pages/P10_se_principle_content_v1.md",
+      "figures_spec": "figures/P10_se_principle_figures_v1.md",
+      "speech": "speeches/P10_se_principle_speech_v1.md",
+      "figures": [
+        "figures/P10_se_principle_F01_v1.mmd",
+        "figures/P10_se_principle_F01_v1.png",
+        "figures/P10_se_principle_F01_v1.svg"
+      ],
+      "sources": [
+        "literature",
+        "se_code"
+      ]
+    },
+    {
+      "page": 11,
+      "slug": "se_implementation",
+      "title": "實際架構修改與公平對照",
+      "seconds": 90,
+      "start": "14:00",
+      "end": "15:30",
+      "content": "pages/P11_se_implementation_content_v1.md",
+      "figures_spec": "figures/P11_se_implementation_figures_v1.md",
+      "speech": "speeches/P11_se_implementation_speech_v1.md",
+      "figures": [
+        "figures/P11_se_implementation_F01_v1.mmd",
+        "figures/P11_se_implementation_F01_v1.png",
+        "figures/P11_se_implementation_F01_v1.svg"
+      ],
+      "sources": [
+        "se_code",
+        "SE",
+        "SE_integration"
+      ]
+    },
+    {
+      "page": 12,
+      "slug": "se_results",
+      "title": "SE三seed結果：本設定不採用",
+      "seconds": 120,
+      "start": "15:30",
+      "end": "17:30",
+      "content": "pages/P12_se_results_content_v1.md",
+      "figures_spec": "figures/P12_se_results_figures_v1.md",
+      "speech": "speeches/P12_se_results_speech_v1.md",
+      "figures": [
+        "figures/P12_se_results_F01_data_v1.csv",
+        "figures/P12_se_results_F01_v1.png",
+        "figures/P12_se_results_F01_v1.svg"
+      ],
+      "sources": [
+        "SE",
+        "SE_pair"
+      ]
+    },
+    {
+      "page": 13,
+      "slug": "candidate_selection",
+      "title": "固定AA001 EMA58的選模理由",
+      "seconds": 90,
+      "start": "17:30",
+      "end": "19:00",
+      "content": "pages/P13_candidate_selection_content_v1.md",
+      "figures_spec": "figures/P13_candidate_selection_figures_v1.md",
+      "speech": "speeches/P13_candidate_selection_speech_v1.md",
+      "figures": [
+        "figures/P13_candidate_selection_F01_data_v1.csv",
+        "figures/P13_candidate_selection_F01_v1.png",
+        "figures/P13_candidate_selection_F01_v1.svg"
+      ],
+      "sources": [
+        "candidate",
+        "test_config",
+        "AA_val"
+      ]
+    },
+    {
+      "page": 14,
+      "slug": "test_results",
+      "title": "固定模型的test與五角色成績",
+      "seconds": 90,
+      "start": "19:00",
+      "end": "20:30",
+      "content": "pages/P14_test_results_content_v1.md",
+      "figures_spec": "figures/P14_test_results_figures_v1.md",
+      "speech": "speeches/P14_test_results_speech_v1.md",
+      "figures": [
+        "figures/P14_test_results_F01_data_v1.csv",
+        "figures/P14_test_results_F01_v1.png",
+        "figures/P14_test_results_F01_v1.svg"
+      ],
+      "sources": [
+        "test",
+        "test_config"
+      ]
+    },
+    {
+      "page": 15,
+      "slug": "case_success",
+      "title": "test CVAT38：五位都抓到，仍有重複框",
+      "seconds": 60,
+      "start": "20:30",
+      "end": "21:30",
+      "content": "pages/P15_case_success_content_v1.md",
+      "figures_spec": "figures/P15_case_success_figures_v1.md",
+      "speech": "speeches/P15_case_success_speech_v1.md",
+      "figures": [
+        "figures/P15_case_success_F01_v1.png",
+        "figures/P15_case_success_F01_v1.svg"
+      ],
+      "sources": [
+        "visual",
+        "test"
+      ]
+    },
+    {
+      "page": 16,
+      "slug": "case_missed",
+      "title": "test CVAT40：五位皆未達展示門檻",
+      "seconds": 60,
+      "start": "21:30",
+      "end": "22:30",
+      "content": "pages/P16_case_missed_content_v1.md",
+      "figures_spec": "figures/P16_case_missed_figures_v1.md",
+      "speech": "speeches/P16_case_missed_speech_v1.md",
+      "figures": [
+        "figures/P16_case_missed_F01_v1.png",
+        "figures/P16_case_missed_F01_v1.svg"
+      ],
+      "sources": [
+        "visual",
+        "test"
+      ]
+    },
+    {
+      "page": 17,
+      "slug": "case_confusion",
+      "title": "test CVAT47：Bart的類別競爭",
+      "seconds": 60,
+      "start": "22:30",
+      "end": "23:30",
+      "content": "pages/P17_case_confusion_content_v1.md",
+      "figures_spec": "figures/P17_case_confusion_figures_v1.md",
+      "speech": "speeches/P17_case_confusion_speech_v1.md",
+      "figures": [
+        "figures/P17_case_confusion_F01_v1.png",
+        "figures/P17_case_confusion_F01_v1.svg"
+      ],
+      "sources": [
+        "visual",
+        "test",
+        "records_code"
+      ]
+    },
+    {
+      "page": 18,
+      "slug": "experience_limits",
+      "title": "實作心得與研究限制",
+      "seconds": 90,
+      "start": "23:30",
+      "end": "25:00",
+      "content": "pages/P18_experience_limits_content_v1.md",
+      "figures_spec": "figures/P18_experience_limits_figures_v1.md",
+      "speech": "speeches/P18_experience_limits_speech_v1.md",
+      "figures": [
+        "figures/P18_experience_limits_F01_v1.mmd",
+        "figures/P18_experience_limits_F01_v1.png",
+        "figures/P18_experience_limits_F01_v1.svg"
+      ],
+      "sources": [
+        "test",
+        "AA_repeats",
+        "A001",
+        "outline"
+      ]
+    },
+    {
+      "page": 19,
+      "slug": "conclusion",
+      "title": "結論與後續研究方向",
+      "seconds": 90,
+      "start": "25:00",
+      "end": "26:30",
+      "content": "pages/P19_conclusion_content_v1.md",
+      "figures_spec": "figures/P19_conclusion_figures_v1.md",
+      "speech": "speeches/P19_conclusion_speech_v1.md",
+      "figures": [
+        "figures/P19_conclusion_F01_v1.mmd",
+        "figures/P19_conclusion_F01_v1.png",
+        "figures/P19_conclusion_F01_v1.svg"
+      ],
+      "sources": [
+        "AA_repeats",
+        "focal",
+        "SE",
+        "test"
+      ]
+    },
+    {
+      "page": 20,
+      "slug": "references",
+      "title": "參考文獻與資料追溯",
+      "seconds": 30,
+      "start": "26:30",
+      "end": "27:00",
+      "content": "pages/P20_references_content_v1.md",
+      "figures_spec": "figures/P20_references_figures_v1.md",
+      "speech": "speeches/P20_references_speech_v1.md",
+      "figures": [
+        "figures/P20_references_F01_v1.mmd",
+        "figures/P20_references_F01_v1.png",
+        "figures/P20_references_F01_v1.svg"
+      ],
+      "sources": [
+        "literature",
+        "identity"
+      ]
+    }
+  ],
+  "sources": {
+    "outline": {
+      "path": "reference/reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md",
+      "sha256": "d4440a8667650a0e739e181daed5604b9cc3e07e6065fa026d2eadaf32cf6b6a",
+      "original_relative_path": "reports/private/final_report/2026-11-14_outline_review_v1/OUTLINE.md",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/final_report/2026-11-14_outline_review_v1",
+      "original_sha256": "d4440a8667650a0e739e181daed5604b9cc3e07e6065fa026d2eadaf32cf6b6a"
+    },
+    "test": {
+      "path": "reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "sha256": "ab1afe26fa96e989e773e997d6301b54384f966dd77a8aab7223d7482db4f477",
+      "original_relative_path": "reports/private/S5_2026-11-14_AA001_test_v5_review_v1/summary.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1",
+      "original_sha256": "ab1afe26fa96e989e773e997d6301b54384f966dd77a8aab7223d7482db4f477"
+    },
+    "test_report": {
+      "path": "reference/reports/private/S5_2026-11-14_AA001_test_v5_review_v1/REPORT.md",
+      "sha256": "8ddbc06fe5b8da2af7a1ea4dfeb34206aba6ada6cbe80a5f0a8cb418c4f9ab1d",
+      "original_relative_path": "reports/private/S5_2026-11-14_AA001_test_v5_review_v1/REPORT.md",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_AA001_test_v5_review_v1",
+      "original_sha256": "8ddbc06fe5b8da2af7a1ea4dfeb34206aba6ada6cbe80a5f0a8cb418c4f9ab1d"
+    },
+    "visual": {
+      "path": "reference/reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json",
+      "sha256": "67e9aa1c01263bde40410a2ba56c23ce30d3c30f2981c0655880c9cdd6f6bac9",
+      "original_relative_path": "reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S5_2026-11-14_test_case_visual_review_v1",
+      "original_sha256": "67e9aa1c01263bde40410a2ba56c23ce30d3c30f2981c0655880c9cdd6f6bac9"
+    },
+    "literature": {
+      "path": "reference/reports/private/literature/2026-11-13_v1/SURVEY_摘要與實驗對照.md",
+      "sha256": "17d1c6caedff890a82a6b9efea1309a2d76b38a3267970e8c73fcb766065e661",
+      "original_relative_path": "reports/private/literature/2026-11-13_v1/SURVEY_摘要與實驗對照.md",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1",
+      "original_sha256": "17d1c6caedff890a82a6b9efea1309a2d76b38a3267970e8c73fcb766065e661"
+    },
+    "papers": {
+      "path": "reference/reports/private/literature/2026-11-13_v1/sources.json",
+      "sha256": "79cdd808ff0a98ca84af7c4dae49f13da46d3f49ee7d6efc5fa3d218d4aab6a5",
+      "original_relative_path": "reports/private/literature/2026-11-13_v1/sources.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/literature/2026-11-13_v1",
+      "original_sha256": "79cdd808ff0a98ca84af7c4dae49f13da46d3f49ee7d6efc5fa3d218d4aab6a5"
+    },
+    "identity": {
+      "path": "reference/reports/private/S3_2026-10-29_test_audit_v2/split800_corrected.csv",
+      "sha256": "a7f8b1b5a661613bce119030a7bca7890b047a500cde7cc4581e70cd70a38ebc",
+      "original_relative_path": "reports/private/S3_2026-10-29_test_audit_v2/split800_corrected.csv",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S3_2026-10-29_test_audit_v2",
+      "original_sha256": "a7f8b1b5a661613bce119030a7bca7890b047a500cde7cc4581e70cd70a38ebc"
+    },
+    "test_manifest": {
+      "path": "reference/annotations/exports/test120_yolo_2026-11-14_v5/manifest.json",
+      "sha256": "4d8c8bae160076ce637c1a55bac4743c4948c3825895947519d1bc7cab218f4c",
+      "original_relative_path": "annotations/exports/test120_yolo_2026-11-14_v5/manifest.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/annotations/exports/test120_yolo_2026-11-14_v5",
+      "original_sha256": "4d8c8bae160076ce637c1a55bac4743c4948c3825895947519d1bc7cab218f4c"
+    },
+    "val_manifest": {
+      "path": "reference/annotations/exports/val120_yolo_2026-11-12_v4/manifest.json",
+      "sha256": "32a3b543871dd2b5338cfc68e50fafb65121879b422af5f72b25678ddd80d54c",
+      "original_relative_path": "annotations/exports/val120_yolo_2026-11-12_v4/manifest.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/annotations/exports/val120_yolo_2026-11-12_v4",
+      "original_sha256": "32a3b543871dd2b5338cfc68e50fafb65121879b422af5f72b25678ddd80d54c"
+    },
+    "AA_preflight": {
+      "path": "reference/runs/experiments/AA001/preflight.json",
+      "sha256": "48b34f7e6688701e53a5aa2cdc8f873943d2910a09362e67ded427df7ddbfa35",
+      "original_relative_path": "runs/experiments/AA001/preflight.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001",
+      "original_sha256": "48b34f7e6688701e53a5aa2cdc8f873943d2910a09362e67ded427df7ddbfa35"
+    },
+    "AA_hyp": {
+      "path": "reference/runs/experiments/AA001/hyp.yaml",
+      "sha256": "40062d7cb2db7c7c1268be211e3b53cc6970e32b1a5f4e8df9394b1e9970c0f8",
+      "original_relative_path": "runs/experiments/AA001/hyp.yaml",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001",
+      "original_sha256": "40062d7cb2db7c7c1268be211e3b53cc6970e32b1a5f4e8df9394b1e9970c0f8"
+    },
+    "AA_effective": {
+      "path": "reference/runs/experiments/AA001/hyp.effective.yaml",
+      "sha256": "0bc51351325ad49f30f2058183ded59555a7c24c08467b1b4c1d75ccd6f5780e",
+      "original_relative_path": "runs/experiments/AA001/hyp.effective.yaml",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001",
+      "original_sha256": "0bc51351325ad49f30f2058183ded59555a7c24c08467b1b4c1d75ccd6f5780e"
+    },
+    "AA_repeats": {
+      "path": "reference/reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md",
+      "sha256": "c8f7fd318cd9e71b87ce5ec85e57479cdbee154d48855613b62f541b72f4dfd0",
+      "original_relative_path": "reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-08_AA_repeats_review_v1",
+      "original_sha256": "c8f7fd318cd9e71b87ce5ec85e57479cdbee154d48855613b62f541b72f4dfd0"
+    },
+    "cls_pair": {
+      "path": "reference/reports/private/S4_2026-11-08_AA_repeats_review_v1/paired_summary.json",
+      "sha256": "26051ebc100d90144734c6456e658160b7105d4e099e854c53c0d7480681bbb2",
+      "original_relative_path": "reports/private/S4_2026-11-08_AA_repeats_review_v1/paired_summary.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-08_AA_repeats_review_v1",
+      "original_sha256": "26051ebc100d90144734c6456e658160b7105d4e099e854c53c0d7480681bbb2"
+    },
+    "focal": {
+      "path": "reference/reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md",
+      "sha256": "bcfe5e89ea2e3ea5b4a062f9b5aac16ca5ac8c79d61170ed8b5be37ca94af512",
+      "original_relative_path": "reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-11_AJAK_review_v1",
+      "original_sha256": "bcfe5e89ea2e3ea5b4a062f9b5aac16ca5ac8c79d61170ed8b5be37ca94af512"
+    },
+    "loss_code": {
+      "path": "reference/vendor/yolov7/utils/loss.py",
+      "sha256": "4466fd90d1d1df53092d3ddc5d1f9d828d6eefbdc418727f3e9a8a685f6365f0",
+      "original_relative_path": "vendor/yolov7/utils/loss.py",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/vendor/yolov7/utils",
+      "original_sha256": "4466fd90d1d1df53092d3ddc5d1f9d828d6eefbdc418727f3e9a8a685f6365f0"
+    },
+    "se_code": {
+      "path": "reference/src/se_p3_runtime.py",
+      "sha256": "ebd8640cf2d59480426d21bd6e497a4b088cc4957d6c913f69f38538eb3a3f81",
+      "original_relative_path": "src/se_p3_runtime.py",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src",
+      "original_sha256": "ebd8640cf2d59480426d21bd6e497a4b088cc4957d6c913f69f38538eb3a3f81"
+    },
+    "SE": {
+      "path": "reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md",
+      "sha256": "bf8f291e2ecb6fafdd7fd3c024961f66623a72918b2ea08e87f26b8c9f0a7a07",
+      "original_relative_path": "reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1",
+      "original_sha256": "bf8f291e2ecb6fafdd7fd3c024961f66623a72918b2ea08e87f26b8c9f0a7a07"
+    },
+    "SE_pair": {
+      "path": "reference/reports/private/S4_2026-11-14_SE_third_seed_review_v1/paired_summary.json",
+      "sha256": "497e3288a5f5f83f1d7a07b7761f3e0759511e25ee7495908c236258df222e5f",
+      "original_relative_path": "reports/private/S4_2026-11-14_SE_third_seed_review_v1/paired_summary.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_review_v1",
+      "original_sha256": "497e3288a5f5f83f1d7a07b7761f3e0759511e25ee7495908c236258df222e5f"
+    },
+    "SE_integration": {
+      "path": "reference/reports/private/S4_2026-11-14_SE_third_seed_integration_review_v1/REPORT.md",
+      "sha256": "379a870acbeb7ceb29d9db5efc99022c387520cd11c655ba24274295b0d79c05",
+      "original_relative_path": "reports/private/S4_2026-11-14_SE_third_seed_integration_review_v1/REPORT.md",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_SE_third_seed_integration_review_v1",
+      "original_sha256": "379a870acbeb7ceb29d9db5efc99022c387520cd11c655ba24274295b0d79c05"
+    },
+    "candidate": {
+      "path": "reference/reports/private/S4_2026-11-14_AAAQ_val_comparison_v1/summary.json",
+      "sha256": "3244d775b8e0951454aeb0bad8b7c170fd5e479a4dfa99039612ed53b982e8cf",
+      "original_relative_path": "reports/private/S4_2026-11-14_AAAQ_val_comparison_v1/summary.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-11-14_AAAQ_val_comparison_v1",
+      "original_sha256": "3244d775b8e0951454aeb0bad8b7c170fd5e479a4dfa99039612ed53b982e8cf"
+    },
+    "AA_val": {
+      "path": "reference/runs/diagnostics/AA001_val_v4_reeval_2026-11-12_v1/AA001/validation_metrics.json",
+      "sha256": "8e35a3cdb9106a2dd498da64345d0e238d6596583a37990ef0ada06c48ea8da3",
+      "original_relative_path": "runs/diagnostics/AA001_val_v4_reeval_2026-11-12_v1/AA001/validation_metrics.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/diagnostics/AA001_val_v4_reeval_2026-11-12_v1/AA001",
+      "original_sha256": "8e35a3cdb9106a2dd498da64345d0e238d6596583a37990ef0ada06c48ea8da3"
+    },
+    "test_config": {
+      "path": "reference/configs/AA001_FINAL_TEST_V5.json",
+      "sha256": "49c2fbd1a5f065b65eed8d66ee72e81b7ff4ebb290d33cd6a2375a1de1ee658d",
+      "original_relative_path": "configs/AA001_FINAL_TEST_V5.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/configs",
+      "original_sha256": "49c2fbd1a5f065b65eed8d66ee72e81b7ff4ebb290d33cd6a2375a1de1ee658d"
+    },
+    "registry": {
+      "path": "reference/reports/private/training/training_registry.json",
+      "sha256": "b8065e76c3df49677805bd44ab0f50969de8e48115c4520527cf10587d33625e",
+      "original_relative_path": "reports/private/training/training_registry.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/training",
+      "original_sha256": "b8065e76c3df49677805bd44ab0f50969de8e48115c4520527cf10587d33625e"
+    },
+    "hyperparameter_guide": {
+      "path": "reference/reports/private/training/hyperparameter_guide.json",
+      "sha256": "d776aedf4964c22b2dcc7fc4cbd22f233f9f37ca2e183c114a0e820b0edcf03c",
+      "original_relative_path": "reports/private/training/hyperparameter_guide.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/training",
+      "original_sha256": "d776aedf4964c22b2dcc7fc4cbd22f233f9f37ca2e183c114a0e820b0edcf03c"
+    },
+    "annotation_rules": {
+      "path": "reference/docs/ANNOTATION_GUIDELINES.md",
+      "sha256": "23ac4fa8908fa207480653a23f4180fa2a27982d9fbab2a00e8ffc4269d04dda",
+      "original_relative_path": "docs/ANNOTATION_GUIDELINES.md",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/docs",
+      "original_sha256": "23ac4fa8908fa207480653a23f4180fa2a27982d9fbab2a00e8ffc4269d04dda"
+    },
+    "records_code": {
+      "path": "reference/src/val_diagnostic_records.py",
+      "sha256": "d1f681f1b3badcebeec16460fd9281725b9c72934850c3d97ce31623c2571adb",
+      "original_relative_path": "src/val_diagnostic_records.py",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/src",
+      "original_sha256": "d1f681f1b3badcebeec16460fd9281725b9c72934850c3d97ce31623c2571adb"
+    },
+    "characters_image": {
+      "path": "figures/P02_task_goals_F01_v1.jpg",
+      "sha256": "41b3bc3c0c243c4aee3cc53b07b22dbb2c525c17aae78b6da0912f493f4f4c9d",
+      "original_relative_path": "data/datasets/simpsons800_split_v1/images/train/41b3bc3c0c243c4aee3cc53b07b22dbb2c525c17aae78b6da0912f493f4f4c9d.jpg",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/data/datasets/simpsons800_split_v1/images/train",
+      "original_sha256": "41b3bc3c0c243c4aee3cc53b07b22dbb2c525c17aae78b6da0912f493f4f4c9d"
+    },
+    "A001": {
+      "path": "reference/reports/private/S4_2026-10-30_A001_review_v1/REPORT.md",
+      "sha256": "b7f59b71447baa721749105b32ba0e59b41e696b2ed541d41e62f797b6e45f8a",
+      "original_relative_path": "reports/private/S4_2026-10-30_A001_review_v1/REPORT.md",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/reports/private/S4_2026-10-30_A001_review_v1",
+      "original_sha256": "b7f59b71447baa721749105b32ba0e59b41e696b2ed541d41e62f797b6e45f8a"
+    },
+    "AA001_best_metrics": {
+      "path": "reference/runs/experiments/AA001/best_validation/metrics.json",
+      "sha256": "e43dfb13bb4cec23170f6d3b35aa0cc87e9aeb62ff8f0143e8a53d6aeece4891",
+      "original_relative_path": "runs/experiments/AA001/best_validation/metrics.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AA001/best_validation",
+      "original_sha256": "e43dfb13bb4cec23170f6d3b35aa0cc87e9aeb62ff8f0143e8a53d6aeece4891"
+    },
+    "AJ001_best_metrics": {
+      "path": "reference/runs/experiments/AJ001/best_validation/metrics.json",
+      "sha256": "fe492052c56936908d32bd0560b64943ecd8bd8a5d50513ed57b32622a1835dc",
+      "original_relative_path": "runs/experiments/AJ001/best_validation/metrics.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AJ001/best_validation",
+      "original_sha256": "fe492052c56936908d32bd0560b64943ecd8bd8a5d50513ed57b32622a1835dc"
+    },
+    "AK001_best_metrics": {
+      "path": "reference/runs/experiments/AK001/best_validation/metrics.json",
+      "sha256": "f0b2250a72a8819a0591f33641e76054126de29dc3d52d056bc6eef80c967cee",
+      "original_relative_path": "runs/experiments/AK001/best_validation/metrics.json",
+      "original_directory": "/Users/mini_summer_x/NCHU/NCHU_Project/YOLOv7_Simpsons/runs/experiments/AK001/best_validation",
+      "original_sha256": "f0b2250a72a8819a0591f33641e76054126de29dc3d52d056bc6eef80c967cee"
+    }
+  },
+  "new_GPU_or_inference": false,
+  "validation_status": "PASS_CONTENT_FIGURE_SOURCE_LINKS",
+  "pending_user_information": [
+    "四人姓名／學號",
+    "實際分工／親身心得",
+    "實際報告排練語速與分工"
+  ],
+  "rehearsal_completed": false,
+  "portable": true,
+  "reference_index": "reference/INDEX.md",
+  "reference_manifest": "reference/MANIFEST.json",
+  "portability_scope": "直接引用檔案與其Markdown連結閉包；不展開JSON歷史權重或資料集路徑",
+  "portability_status": "PASS_RELOCATED_FOLDER_TEST",
+  "supplements": [
+    {
+      "path": "supplements/YOLOv7_architecture_2026-11-15_v1/README.md",
+      "date": "2026-11-15",
+      "paper_sha256": "ba3fd0635a412b726b2bdab6ec9c88254f9d40248eb4f6a4a8d1f46420ffa46d",
+      "latest_F01": "supplements/YOLOv7_architecture_2026-11-15_v1/F01_standard_architecture_v2.png"
+    }
+  ],
+  "latest_portability_audit": "checks/portability_audit_v3.json"
+}

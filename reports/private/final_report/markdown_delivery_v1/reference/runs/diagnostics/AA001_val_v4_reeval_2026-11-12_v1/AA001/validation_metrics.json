@@ -1,0 +1,113 @@
+{
+  "model_role": "ema",
+  "images": 120,
+  "classes": [
+    {
+      "class_id": 0,
+      "class_name": "homer_simpson",
+      "ground_truth_instances": 87,
+      "precision": 0.9035128724219589,
+      "recall": 0.8610755886549601,
+      "ap50": 0.9184600340234871,
+      "ap50_95": 0.7510187030077687
+    },
+    {
+      "class_id": 1,
+      "class_name": "marge_simpson",
+      "ground_truth_instances": 39,
+      "precision": 0.8804067698519548,
+      "recall": 0.7692307692307693,
+      "ap50": 0.8050694290760141,
+      "ap50_95": 0.6383084161453153
+    },
+    {
+      "class_id": 2,
+      "class_name": "bart_simpson",
+      "ground_truth_instances": 66,
+      "precision": 0.8683159083463683,
+      "recall": 0.6212121212121212,
+      "ap50": 0.6963883786154274,
+      "ap50_95": 0.6236370049378963
+    },
+    {
+      "class_id": 3,
+      "class_name": "lisa_simpson",
+      "ground_truth_instances": 34,
+      "precision": 0.817795931792791,
+      "recall": 0.8235294117647058,
+      "ap50": 0.8883394759183444,
+      "ap50_95": 0.7935492583145456
+    },
+    {
+      "class_id": 4,
+      "class_name": "maggie_simpson",
+      "ground_truth_instances": 20,
+      "precision": 0.8310703530895743,
+      "recall": 0.75,
+      "ap50": 0.779049970489644,
+      "ap50_95": 0.5702963065941201
+    }
+  ],
+  "overall": [
+    0.8602203671005293,
+    0.7650095781725114,
+    0.8174614576245833,
+    0.6753619377999291
+  ],
+  "candidate_conf": 0.001,
+  "nms_iou": 0.6,
+  "v5_metric": false,
+  "matrix_conf": 0.25,
+  "matrix_iou": 0.45,
+  "matrix_orientation": "rows_predicted_columns_true",
+  "matrix_counts": [
+    [
+      76,
+      0,
+      0,
+      0,
+      0,
+      9
+    ],
+    [
+      0,
+      30,
+      0,
+      0,
+      0,
+      7
+    ],
+    [
+      2,
+      0,
+      40,
+      0,
+      1,
+      5
+    ],
+    [
+      0,
+      0,
+      2,
+      27,
+      2,
+      4
+    ],
+    [
+      0,
+      0,
+      1,
+      2,
+      12,
+      4
+    ],
+    [
+      9,
+      9,
+      23,
+      5,
+      5,
+      0
+    ]
+  ]
+}

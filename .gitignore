@@ -49,8 +49,17 @@ docker-compose*.yml
 docker-compose*.yaml
 compose.local.*
 
-# 稽核私密明細；純文字摘要須人工審查後才納入 Git
-/reports/private/
+# 稽核私密明細；純文字摘要須人工審查後才納入 Git（僅放行已核准之論文導讀與期末報告交付包）
+/reports/private/*
+!/reports/private/yolov7_paper_reading/
+!/reports/private/yolov7_paper_reading/**
+!/reports/private/yolov7_paper_reading/**/*.png
+!/reports/private/final_report/
+/reports/private/final_report/*
+!/reports/private/final_report/markdown_delivery_v1/
+!/reports/private/final_report/markdown_delivery_v1/**
+!/reports/private/final_report/markdown_delivery_v1/**/*.png
+!/reports/private/final_report/markdown_delivery_v1/**/*.jpg
 *.private.*
 
 # 暫存下載與交付報表
