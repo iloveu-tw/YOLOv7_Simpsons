@@ -60,6 +60,16 @@ compose.local.*
 !/reports/private/final_report/markdown_delivery_v1/**
 !/reports/private/final_report/markdown_delivery_v1/**/*.png
 !/reports/private/final_report/markdown_delivery_v1/**/*.jpg
+
+# 2026-12-01 已核對並授權推送的口頭講稿文字交付
+!/reports/private/final_report/oral_alignment_2026-12-01_v1/
+/reports/private/final_report/oral_alignment_2026-12-01_v1/*
+!/reports/private/final_report/oral_alignment_2026-12-01_v1/README.md
+!/reports/private/final_report/oral_alignment_2026-12-01_v1/隨身練習版_口頭簡報講稿.md
+!/reports/private/final_report/oral_alignment_2026-12-01_v1/對齊檢視與時間表.md
+!/reports/private/final_report/oral_alignment_2026-12-01_v1/逐頁口頭講稿_20至25分鐘.md
+!/reports/private/final_report/oral_alignment_2026-12-01_v1/問答備用稿.md
+!/reports/private/final_report/oral_alignment_2026-12-01_v1/alignment_audit.json
 *.private.*
 
 # 暫存下載與交付報表
