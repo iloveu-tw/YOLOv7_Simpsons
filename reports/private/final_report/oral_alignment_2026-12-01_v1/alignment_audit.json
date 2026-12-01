@@ -452,12 +452,29 @@
   "outputs": {
     "逐頁口頭講稿_20至25分鐘.md": "05e0b45eed60614e917c8a40a9c8c65ec786e9dfe64b6d5974100f3ee91cb8a6",
     "對齊檢視與時間表.md": "e4b3af4a143db51b9f9a27350b2c36f450b1d238a6c0e3b667236a0a5e96909f",
-    "README.md": "66e5f0d3cd37b32d028d5625e2ea96911adcb9f5adacfcbc9e9ec3da632d38c3",
+    "README.md": "df81dea260b8c02cbd89e6b0f5643a2ffa38a695571cc90fd764a52162e030d8",
     "問答備用稿.md": "7ea81d6050683e2e09f6d04a0321b90d14904d85f4fbdf567ff59ab208f2ae8c",
-    "隨身練習版_口頭簡報講稿.md": "476d08e4e1266faab91aca4be4b880c62ea2f81a8e6b35726336ebdf9a7a57c2"
+    "隨身練習版_口頭簡報講稿.md": "476d08e4e1266faab91aca4be4b880c62ea2f81a8e6b35726336ebdf9a7a57c2",
+    "32頁逐頁口頭講稿_含白話原理與記憶重點_2026-12-01_v1.md": "32b133c656a99485567453762dc5ceb37e52ec0c08af60ff5f16eff7806a1aa2",
+    "逐頁白話原理說明_對照口頭講稿.md": "ef0c16b37c8a841551b287e4f99037c1e8c71f3a7728d10872f30948f3a42239"
   },
   "additional_checked_source": "runs/experiments/AA001/report.json",
   "aa001_observed_optimizer_steps": 625,
   "handoff_updated": true,
-  "portable_practice_slide_count": 28
+  "portable_practice_slide_count": 28,
+  "plain_language_guide": {
+    "file": "逐頁白話原理說明_對照口頭講稿.md",
+    "pages": 32,
+    "purpose": "對照講稿的理解讀本，不取代主講時間預算",
+    "local_links_checked": 10,
+    "original_speeches_unchanged": true
+  },
+  "combined_speech_guide": {
+    "file": "32頁逐頁口頭講稿_含白話原理與記憶重點_2026-12-01_v1.md",
+    "pages": 32,
+    "parts_per_page": 5,
+    "original_speech_exact_match": true,
+    "original_files_unchanged": true,
+    "local_links_checked": 5
+  }
 }
