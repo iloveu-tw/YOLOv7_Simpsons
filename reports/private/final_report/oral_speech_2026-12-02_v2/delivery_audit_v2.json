@@ -1,0 +1,395 @@
+{
+  "version": "v2",
+  "date": "2026-12-02",
+  "status": "DRAFT_FOR_USER_REVIEW",
+  "authorized_scope": "依使用者指示一次性重寫純口頭講稿並推送GitHub",
+  "main_target_seconds": 1410,
+  "appendices_in_main": false,
+  "other_member_reserved_seconds": 90,
+  "timing_measured": false,
+  "animation_verified": false,
+  "projection_verified": false,
+  "user_review_complete": false,
+  "slides": [
+    {
+      "slide": 1,
+      "title": "封面",
+      "target_seconds": 25,
+      "start_seconds": 0,
+      "end_seconds": 25,
+      "han_characters": 94,
+      "spoken_character_count": 112,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 2,
+      "title": "研究流程",
+      "target_seconds": 35,
+      "start_seconds": 25,
+      "end_seconds": 60,
+      "han_characters": 108,
+      "spoken_character_count": 137,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 3,
+      "title": "任務與資料",
+      "target_seconds": 5,
+      "start_seconds": 60,
+      "end_seconds": 65,
+      "han_characters": 16,
+      "spoken_character_count": 17,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 4,
+      "title": "任務定義",
+      "target_seconds": 45,
+      "start_seconds": 65,
+      "end_seconds": 110,
+      "han_characters": 144,
+      "spoken_character_count": 157,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 5,
+      "title": "資料集與切分",
+      "target_seconds": 65,
+      "start_seconds": 110,
+      "end_seconds": 175,
+      "han_characters": 201,
+      "spoken_character_count": 248,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 6,
+      "title": "標註流程",
+      "target_seconds": 60,
+      "start_seconds": 175,
+      "end_seconds": 235,
+      "han_characters": 193,
+      "spoken_character_count": 227,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 7,
+      "title": "方法",
+      "target_seconds": 5,
+      "start_seconds": 235,
+      "end_seconds": 240,
+      "han_characters": 11,
+      "spoken_character_count": 12,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 8,
+      "title": "評估流程與指標",
+      "target_seconds": 75,
+      "start_seconds": 240,
+      "end_seconds": 315,
+      "han_characters": 208,
+      "spoken_character_count": 313,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 9,
+      "title": "模型與訓練設定",
+      "target_seconds": 85,
+      "start_seconds": 315,
+      "end_seconds": 400,
+      "han_characters": 226,
+      "spoken_character_count": 319,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 10,
+      "title": "實驗",
+      "target_seconds": 5,
+      "start_seconds": 400,
+      "end_seconds": 405,
+      "han_characters": 12,
+      "spoken_character_count": 14,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 11,
+      "title": "調參總覽",
+      "target_seconds": 40,
+      "start_seconds": 405,
+      "end_seconds": 445,
+      "han_characters": 139,
+      "spoken_character_count": 165,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 12,
+      "title": "cls三seed對照",
+      "target_seconds": 90,
+      "start_seconds": 445,
+      "end_seconds": 535,
+      "han_characters": 238,
+      "spoken_character_count": 301,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 13,
+      "title": "Focal Loss",
+      "target_seconds": 80,
+      "start_seconds": 535,
+      "end_seconds": 615,
+      "han_characters": 227,
+      "spoken_character_count": 308,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 14,
+      "title": "SE通道注意力",
+      "target_seconds": 60,
+      "start_seconds": 615,
+      "end_seconds": 675,
+      "han_characters": 174,
+      "spoken_character_count": 197,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 15,
+      "title": "SE接入與公平對照",
+      "target_seconds": 70,
+      "start_seconds": 675,
+      "end_seconds": 745,
+      "han_characters": 208,
+      "spoken_character_count": 290,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 16,
+      "title": "SE三seed結果",
+      "target_seconds": 90,
+      "start_seconds": 745,
+      "end_seconds": 835,
+      "han_characters": 230,
+      "spoken_character_count": 317,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 17,
+      "title": "結果",
+      "target_seconds": 5,
+      "start_seconds": 835,
+      "end_seconds": 840,
+      "han_characters": 18,
+      "spoken_character_count": 20,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 18,
+      "title": "最終模型選擇",
+      "target_seconds": 75,
+      "start_seconds": 840,
+      "end_seconds": 915,
+      "han_characters": 196,
+      "spoken_character_count": 282,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 19,
+      "title": "Test整體與角色成績",
+      "target_seconds": 70,
+      "start_seconds": 915,
+      "end_seconds": 985,
+      "han_characters": 193,
+      "spoken_character_count": 283,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 20,
+      "title": "案例一：找齊角色，仍有重複框",
+      "target_seconds": 45,
+      "start_seconds": 985,
+      "end_seconds": 1030,
+      "han_characters": 151,
+      "spoken_character_count": 181,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 21,
+      "title": "案例二：背影遠景下的低信心與漏抓",
+      "target_seconds": 55,
+      "start_seconds": 1030,
+      "end_seconds": 1085,
+      "han_characters": 174,
+      "spoken_character_count": 210,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 22,
+      "title": "案例三：定位、分類與配對的差別",
+      "target_seconds": 65,
+      "start_seconds": 1085,
+      "end_seconds": 1150,
+      "han_characters": 195,
+      "spoken_character_count": 259,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 23,
+      "title": "總結",
+      "target_seconds": 5,
+      "start_seconds": 1150,
+      "end_seconds": 1155,
+      "han_characters": 16,
+      "spoken_character_count": 17,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 24,
+      "title": "實作收穫與研究限制",
+      "target_seconds": 65,
+      "start_seconds": 1155,
+      "end_seconds": 1220,
+      "han_characters": 208,
+      "spoken_character_count": 258,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 25,
+      "title": "鄭博仁分工與心得",
+      "target_seconds": 70,
+      "start_seconds": 1220,
+      "end_seconds": 1290,
+      "han_characters": 134,
+      "spoken_character_count": 159,
+      "other_member_reserved_seconds": 30
+    },
+    {
+      "slide": 26,
+      "title": "組員發言續",
+      "target_seconds": 60,
+      "start_seconds": 1290,
+      "end_seconds": 1350,
+      "han_characters": 0,
+      "spoken_character_count": 0,
+      "other_member_reserved_seconds": 60
+    },
+    {
+      "slide": 27,
+      "title": "結論",
+      "target_seconds": 50,
+      "start_seconds": 1350,
+      "end_seconds": 1400,
+      "han_characters": 156,
+      "spoken_character_count": 210,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 28,
+      "title": "參考文獻與致謝",
+      "target_seconds": 10,
+      "start_seconds": 1400,
+      "end_seconds": 1410,
+      "han_characters": 36,
+      "spoken_character_count": 41,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 29,
+      "title": "附錄A：評估設定與角色成績",
+      "target_seconds": 0,
+      "start_seconds": 1410,
+      "end_seconds": 1410,
+      "han_characters": 172,
+      "spoken_character_count": 244,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 30,
+      "title": "附錄B：超參數與訓練批次",
+      "target_seconds": 0,
+      "start_seconds": 1410,
+      "end_seconds": 1410,
+      "han_characters": 218,
+      "spoken_character_count": 297,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 31,
+      "title": "附錄C：本機訓練環境",
+      "target_seconds": 0,
+      "start_seconds": 1410,
+      "end_seconds": 1410,
+      "han_characters": 122,
+      "spoken_character_count": 188,
+      "other_member_reserved_seconds": 0
+    },
+    {
+      "slide": 32,
+      "title": "附錄D：資料來源與角色框數",
+      "target_seconds": 0,
+      "start_seconds": 1410,
+      "end_seconds": 1410,
+      "han_characters": 159,
+      "spoken_character_count": 205,
+      "other_member_reserved_seconds": 0
+    }
+  ],
+  "v1_and_pptx_unchanged": true,
+  "protected_source_sha256": {
+    "YOLOv7_辛普森五角色偵測_期末報告.pptx": "8af786720c3519f008c0235131446a4a877178c65482929e1aa8f861869c53b4",
+    "reports/private/final_report/oral_alignment_2026-12-01_v1/32頁逐頁口頭講稿_含白話原理與記憶重點_2026-12-01_v1.md": "32b133c656a99485567453762dc5ceb37e52ec0c08af60ff5f16eff7806a1aa2",
+    "reports/private/final_report/oral_alignment_2026-12-01_v1/README.md": "df81dea260b8c02cbd89e6b0f5643a2ffa38a695571cc90fd764a52162e030d8",
+    "reports/private/final_report/oral_alignment_2026-12-01_v1/alignment_audit.json": "27c224e5464dcb20ef5256a8ac05bb22df00676b2927176b09c9f7b35f3db5aa",
+    "reports/private/final_report/oral_alignment_2026-12-01_v1/問答備用稿.md": "7ea81d6050683e2e09f6d04a0321b90d14904d85f4fbdf567ff59ab208f2ae8c",
+    "reports/private/final_report/oral_alignment_2026-12-01_v1/對齊檢視與時間表.md": "e4b3af4a143db51b9f9a27350b2c36f450b1d238a6c0e3b667236a0a5e96909f",
+    "reports/private/final_report/oral_alignment_2026-12-01_v1/逐頁口頭講稿_20至25分鐘.md": "05e0b45eed60614e917c8a40a9c8c65ec786e9dfe64b6d5974100f3ee91cb8a6",
+    "reports/private/final_report/oral_alignment_2026-12-01_v1/逐頁白話原理說明_對照口頭講稿.md": "ef0c16b37c8a841551b287e4f99037c1e8c71f3a7728d10872f30948f3a42239",
+    "reports/private/final_report/oral_alignment_2026-12-01_v1/隨身練習版_口頭簡報講稿.md": "476d08e4e1266faab91aca4be4b880c62ea2f81a8e6b35726336ebdf9a7a57c2"
+  },
+  "technical_source_sha256": {
+    "reports/private/training/training_registry.json": "b8065e76c3df49677805bd44ab0f50969de8e48115c4520527cf10587d33625e",
+    "runs/experiments/AA001/opt.yaml": "4b17cbf120bf8ee057598e8cbd56eaab3f44b61dcf13a725afe5983f4fb67d70",
+    "runs/experiments/AA001/hyp.yaml": "40062d7cb2db7c7c1268be211e3b53cc6970e32b1a5f4e8df9394b1e9970c0f8",
+    "vendor/yolov7/cfg/training/yolov7.yaml": "da26e51313758a1c65f585ba84e75ab600225c7cbddfdee39bb44027f2277655",
+    "vendor/yolov7/models/yolo.py": "35a9e61ea6a1b835a206e0240b2675c0e794223334bcd184ecae02dbdb8242bb",
+    "vendor/yolov7/train.py": "5c0d583d3764e8cb81a171db1f7d146285ac65359f2ef511c582e8548257b7e4",
+    "vendor/yolov7/utils/loss.py": "4466fd90d1d1df53092d3ddc5d1f9d828d6eefbdc418727f3e9a8a685f6365f0",
+    "vendor/yolov7/utils/general.py": "42f8421d8e17f87664cb355ed65d23bd1ce24a6f60512902d3a62152ebaa1eee",
+    "reports/private/S4_2026-11-08_AA_repeats_review_v1/REPORT.md": "c8f7fd318cd9e71b87ce5ec85e57479cdbee154d48855613b62f541b72f4dfd0",
+    "reports/private/S4_2026-11-11_AJAK_review_v1/REPORT.md": "bcfe5e89ea2e3ea5b4a062f9b5aac16ca5ac8c79d61170ed8b5be37ca94af512",
+    "reports/private/S4_2026-11-14_SE_third_seed_integration_review_v1/REPORT.md": "379a870acbeb7ceb29d9db5efc99022c387520cd11c655ba24274295b0d79c05",
+    "reports/private/S4_2026-11-14_AAAQ_val_comparison_v1/REPORT.md": "a53104b7a79cf50997c2af6fd096b6e6f6bc22c31b6178baeb6f87dec7ce0686",
+    "reports/private/S5_2026-11-14_AA001_test_v5_review_v1/REPORT.md": "8ddbc06fe5b8da2af7a1ea4dfeb34206aba6ada6cbe80a5f0a8cb418c4f9ab1d",
+    "reports/private/S5_2026-11-14_test_case_visual_review_v1/review.json": "67e9aa1c01263bde40410a2ba56c23ce30d3c30f2981c0655880c9cdd6f6bac9",
+    "reports/audits/S1_2026-10-22_inventory.md": "94457b6052b1f4e5801cf6543c69c48a907057b35d3520a19553dbe3e233ba38",
+    "reports/private/S4_2026-11-14_SE_third_seed_review_v1/REPORT.md": "bf8f291e2ecb6fafdd7fd3c024961f66623a72918b2ea08e87f26b8c9f0a7a07",
+    "reports/private/S4_2026-11-14_SE_third_seed_review_v1/paired_summary.json": "497e3288a5f5f83f1d7a07b7761f3e0759511e25ee7495908c236258df222e5f"
+  },
+  "outputs_sha256": {
+    "純口頭講稿_v2_2026-12-02.md": "6439e46fd0cf695b623a692f3306c5033f51b78120c1c3b5a5fc6e2dec7b5679",
+    "README.md": "afcbb96e6a0bd1fce3e50371828119e9555c3e901a626d37e14863f3afb9ae5d"
+  },
+  "review_checks": {
+    "32_page_order": "PASS",
+    "23m30s_budget_sum": "PASS",
+    "other_members_not_invented": "PASS",
+    "source_unchanged": "PASS",
+    "spoken_time": "NOT_MEASURED",
+    "narrative_and_technical_review": "PASS_STATIC_REVIEW",
+    "all_61_formal_opt_official_weights_resume_false": "PASS",
+    "metrics_and_validation_versions_against_reports": "PASS",
+    "fixed_confusion_matrix_separate_from_AP": "PASS",
+    "source_mechanism_vs_observed_effect_separated": "PASS"
+  },
+  "scope_exclusions": [
+    "修改PPTX",
+    "更新v1解說文件",
+    "圖片審核",
+    "訓練與推論",
+    "發布圖片或模型權重"
+  ],
+  "review_notes": [
+    "原理核對標準架構／ComputeLoss／Focal／NMS本機實作；不將論文所有策略視為本組已啟用。",
+    "SE成績依第三seed正式結果與paired_summary；整合驗收僅支持梯度、更新、EMA及存讀流程。",
+    "口頭稿稱固定比較條件的範圍明確限於接下來cls、Focal及SE對照，不擴大成所有61次都固定訓練預算。",
+    "換頁與預留時間為設計值，未完成真人計時。"
+  ]
+}

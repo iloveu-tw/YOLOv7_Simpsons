@@ -72,6 +72,14 @@ compose.local.*
 !/reports/private/final_report/oral_alignment_2026-12-01_v1/alignment_audit.json
 !/reports/private/final_report/oral_alignment_2026-12-01_v1/逐頁白話原理說明_對照口頭講稿.md
 !/reports/private/final_report/oral_alignment_2026-12-01_v1/32頁逐頁口頭講稿_含白話原理與記憶重點_2026-12-01_v1.md
+
+# 2026-12-02 已授權發布的純口頭講稿v2
+!/reports/private/final_report/oral_speech_2026-12-02_v2/
+/reports/private/final_report/oral_speech_2026-12-02_v2/*
+!/reports/private/final_report/oral_speech_2026-12-02_v2/README.md
+!/reports/private/final_report/oral_speech_2026-12-02_v2/純口頭講稿_v2_2026-12-02.md
+!/reports/private/final_report/oral_speech_2026-12-02_v2/delivery_audit_v2.json
+
 *.private.*
 
 # 暫存下載與交付報表
